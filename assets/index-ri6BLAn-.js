@@ -11869,9 +11869,35 @@ Escaped percent pairs (`,(0,E.jsx)(t.code,{children:`%%`}),`) stay literal.`]}),
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`)`}),`
 `]})]})}),`
+`,(0,E.jsxs)(t.h3,{id:`no-plural-one-without-count`,children:[(0,E.jsx)(t.code,{children:`no-plural-one-without-count`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#no-plural-one-without-count`,children:`#`})]}),`
+`,(0,E.jsxs)(t.p,{children:[`The `,(0,E.jsx)(t.code,{children:`one`}),` branch of a `,(0,E.jsx)(t.code,{children:`plural`}),` or `,(0,E.jsx)(t.code,{children:`selectordinal`}),` must show the count, with `,(0,E.jsx)(t.code,{children:`#`}),` or the plural's own argument. Put wording that only fits exactly one, like "Someone" or "Delete file", in `,(0,E.jsx)(t.code,{children:`=1 {…}`}),`, and keep a counted `,(0,E.jsx)(t.code,{children:`one`}),` for locales that need it (strict config's `,(0,E.jsx)(t.code,{children:`enforce-plural-rules`}),` requires `,(0,E.jsx)(t.code,{children:`one`}),`). In strict config.`]}),`
+`,(0,E.jsxs)(t.p,{children:[(0,E.jsx)(t.code,{children:`#`}),` inside a nested plural is that plural's count, so it doesn't satisfy the outer one.`]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-15`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-15`,children:`#`})]}),`
+`,(0,E.jsxs)(t.ul,{children:[`
+`,(0,E.jsxs)(t.li,{children:[(0,E.jsx)(t.code,{children:`one`}),` is not "exactly 1". Russian and Ukrainian use it for 21, 31 and 101, and French for 0 and 1.5. A translation that keeps the branch structure tells 21 people that "someone" joined.`]}),`
+`,(0,E.jsxs)(t.li,{children:[(0,E.jsx)(t.a,{href:`#no-missing-icu-plural-one-placeholders`,children:(0,E.jsx)(t.code,{children:`no-missing-icu-plural-one-placeholders`})}),` catches `,(0,E.jsx)(t.code,{children:`one {1 thing}`}),`. This rule catches `,(0,E.jsx)(t.code,{children:`one`}),` branches with no number at all.`]}),`
+`]}),`
+`,(0,E.jsx)(t.pre,{className:`language-tsx`,children:(0,E.jsxs)(t.code,{className:`language-tsx code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword`,children:`const`}),` messages `,(0,E.jsx)(t.span,{className:`token operator`,children:`=`}),` `,(0,E.jsx)(t.span,{className:`token function`,children:`defineMessages`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`(`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token comment`,children:`// WORKS`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  foo`,(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    defaultMessage`,(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`      `,(0,E.jsx)(t.span,{className:`token string`,children:`'{count, plural, =1 {Someone joined} one {# member joined} other {# members joined}}'`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token comment`,children:`// WORKS`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  bar`,(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    defaultMessage`,(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`      `,(0,E.jsx)(t.span,{className:`token string`,children:`'{count, plural, =1 {Delete file} one {Delete # file} other {Delete # files}}'`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token comment`,children:`// FAILS`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  baz`,(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    defaultMessage`,(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`      `,(0,E.jsx)(t.span,{className:`token string`,children:`'{count, plural, one {Someone joined} other {# members joined}}'`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`)`}),`
+`]})]})}),`
 `,(0,E.jsxs)(t.h3,{id:`enforce-id`,children:[(0,E.jsx)(t.code,{children:`enforce-id`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#enforce-id`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`This enforces generated ID to be set in `,(0,E.jsx)(t.code,{children:`MessageDescriptor`}),`.`]}),`
-`,(0,E.jsxs)(t.h4,{id:`why-15`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-15`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-16`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-16`,children:`#`})]}),`
 `,(0,E.jsx)(t.p,{children:`Pipelines can enforce automatic/manual ID generation at the linter level (autofix to insert autogen ID) so this guarantees that.`}),`
 `,(0,E.jsx)(t.pre,{className:`language-tsx`,children:(0,E.jsxs)(t.code,{className:`language-tsx code-highlight`,children:[(0,E.jsx)(t.span,{className:`code-line`,children:`
 `}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword`,children:`const`}),` messages `,(0,E.jsx)(t.span,{className:`token operator`,children:`=`}),` `,(0,E.jsx)(t.span,{className:`token function`,children:`defineMessages`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`(`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
@@ -11914,7 +11940,7 @@ Escaped percent pairs (`,(0,E.jsx)(t.code,{children:`%%`}),`) stay literal.`]}),
 `]}),`
 `,(0,E.jsxs)(t.h3,{id:`no-invalid-icu`,children:[(0,E.jsx)(t.code,{children:`no-invalid-icu`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#no-invalid-icu`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`This bans strings inside `,(0,E.jsx)(t.code,{children:`defaultMessage`}),`\xA0that are syntactically invalid.`]}),`
-`,(0,E.jsxs)(t.h4,{id:`why-16`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-16`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-17`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-17`,children:`#`})]}),`
 `,(0,E.jsx)(t.p,{children:`It's easy to miss strings that look correct to you as a developer but which are actually syntactically invalid ICU strings. For instance, the following would cause an eslint error:`}),`
 `,(0,E.jsx)(t.pre,{className:`language-typescript`,children:(0,E.jsxs)(t.code,{className:`language-typescript code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`formatMessage`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`(`}),`
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
@@ -11949,7 +11975,7 @@ Escaped percent pairs (`,(0,E.jsx)(t.code,{children:`%%`}),`) stay literal.`]}),
 `]})]})}),`
 `,(0,E.jsxs)(t.h3,{id:`no-id`,children:[(0,E.jsx)(t.code,{children:`no-id`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#no-id`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`This bans explicit ID in `,(0,E.jsx)(t.code,{children:`MessageDescriptor`}),`.`]}),`
-`,(0,E.jsxs)(t.h4,{id:`why-17`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-17`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-18`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-18`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`We generally encourage automatic ID generation due to `,(0,E.jsx)(t.a,{href:`https://formatjs.github.io/docs/getting-started/message-declaration`,children:`these reasons`}),`. This makes sure no explicit IDs are set.`]}),`
 `,(0,E.jsxs)(t.h3,{id:`no-complex-selectors`,children:[(0,E.jsx)(t.code,{children:`no-complex-selectors`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#no-complex-selectors`,children:`#`})]}),`
 `,(0,E.jsx)(t.p,{children:`Make sure a sentence is not too complex.
@@ -11977,7 +12003,7 @@ Default complexity limit is 20 (using `,(0,E.jsx)(t.a,{href:`https://help.smartl
 `]})]})}),`
 `,(0,E.jsxs)(t.h3,{id:`no-useless-message`,children:[(0,E.jsx)(t.code,{children:`no-useless-message`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#no-useless-message`,children:`#`})]}),`
 `,(0,E.jsx)(t.p,{children:`This bans messages that do not require translation.`}),`
-`,(0,E.jsxs)(t.h4,{id:`why-18`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-18`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-19`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-19`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Messages like `,(0,E.jsx)(t.code,{children:`{test}`}),` is not actionable by translators. The code should just directly reference `,(0,E.jsx)(t.code,{children:`test`}),`.`]}),`
 `,(0,E.jsxs)(t.h3,{id:`prefer-formatted-message`,children:[(0,E.jsx)(t.code,{children:`prefer-formatted-message`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#prefer-formatted-message`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Use `,(0,E.jsx)(t.code,{children:`<FormattedMessage>`}),` instead of the imperative `,(0,E.jsx)(t.code,{children:`intl.formatMessage(...)`}),` if applicable.`]}),`
@@ -11991,14 +12017,14 @@ Default complexity limit is 20 (using `,(0,E.jsx)(t.a,{href:`https://help.smartl
 `})]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token plain-text`,children:`  `}),(0,E.jsxs)(t.span,{className:`token tag`,children:[(0,E.jsxs)(t.span,{className:`token tag`,children:[(0,E.jsx)(t.span,{className:`token punctuation`,children:`<`}),(0,E.jsx)(t.span,{className:`token class-name`,children:`FormattedMessage`})]}),` `,(0,E.jsx)(t.span,{className:`token attr-name`,children:`defaultMessage`}),(0,E.jsxs)(t.span,{className:`token attr-value`,children:[(0,E.jsx)(t.span,{className:`token punctuation attr-equals`,children:`=`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`"`}),`hello`,(0,E.jsx)(t.span,{className:`token punctuation`,children:`"`})]}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`/>`})]}),(0,E.jsx)(t.span,{className:`token plain-text`,children:`
 `})]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token plain-text`}),(0,E.jsxs)(t.span,{className:`token tag`,children:[(0,E.jsxs)(t.span,{className:`token tag`,children:[(0,E.jsx)(t.span,{className:`token punctuation`,children:`</`}),`p`]}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`>`})]}),`
 `]})]})}),`
-`,(0,E.jsxs)(t.h4,{id:`why-19`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-19`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-20`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-20`,children:`#`})]}),`
 `,(0,E.jsx)(t.p,{children:`Consistent coding style in JSX and less syntax clutter.`}),`
 `,(0,E.jsxs)(t.p,{children:[(0,E.jsx)(t.code,{children:`--fix`}),` converts direct JSX children from `,(0,E.jsx)(t.code,{children:`useIntl()`}),` bindings and manages
 `,(0,E.jsx)(t.code,{children:`FormattedMessage`}),` imports. Only plain inline descriptors are fixed; unsafe
 cases remain report-only. Hook calls are retained.`]}),`
 `,(0,E.jsxs)(t.h3,{id:`prefer-full-sentence`,children:[(0,E.jsx)(t.code,{children:`prefer-full-sentence`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#prefer-full-sentence`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Messages should be self-contained; complete labels and intentional notation are valid too. Leading or trailing whitespace in a message suggests it is a fragment being concatenated with other strings, which is an anti-pattern for localization. Placeholders joined directly to words, such as `,(0,E.jsx)(t.code,{children:`{count}day`}),`, also fail because units and spacing vary by locale.`]}),`
-`,(0,E.jsxs)(t.h4,{id:`why-20`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-20`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-21`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-21`,children:`#`})]}),`
 `,(0,E.jsxs)(t.ul,{children:[`
 `,(0,E.jsx)(t.li,{children:`String concatenation breaks translation because different languages have different word orders, grammar rules, and sentence structures.`}),`
 `,(0,E.jsx)(t.li,{children:`Translators need the full sentence to produce an accurate translation.`}),`
@@ -12102,7 +12128,7 @@ cases remain report-only. Hook calls are retained.`]}),`
 `]})})})}),(0,E.jsx)(t.span,{className:`code-line`,children:(0,E.jsx)(t.span,{className:`token argument`,children:(0,E.jsxs)(t.span,{className:`token content`,children:[(0,E.jsxs)(t.span,{className:`token plural-style`,children:[`    `,(0,E.jsx)(t.span,{className:`token selector`,children:(0,E.jsx)(t.span,{className:`token keyword`,children:`other`})}),` `,(0,E.jsxs)(t.span,{className:`token nested-message`,children:[(0,E.jsx)(t.span,{className:`token message-delimiter punctuation`,children:`{`}),(0,E.jsx)(t.span,{className:`token message`,children:`#th`}),(0,E.jsx)(t.span,{className:`token message-delimiter punctuation`,children:`}`})]})]}),`
 `]})})}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsxs)(t.span,{className:`token argument`,children:[(0,E.jsx)(t.span,{className:`token content`}),(0,E.jsx)(t.span,{className:`token argument-delimiter operator`,children:`}`})]}),` place.
 `]})]})}),`
-`,(0,E.jsxs)(t.h4,{id:`why-21`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-21`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`why-22`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-22`,children:`#`})]}),`
 `,(0,E.jsxs)(t.ol,{children:[`
 `,(0,E.jsx)(t.li,{children:`More concise message.`}),`
 `,(0,E.jsx)(t.li,{children:`Ensures that the count are correctly formatted as numbers.`}),`
