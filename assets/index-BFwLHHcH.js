@@ -11925,6 +11925,28 @@ Escaped percent pairs (`,(0,E.jsx)(t.code,{children:`%%`}),`) stay literal.`]}),
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),`
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token punctuation`,children:`)`}),`
 `]})]})}),`
+`,(0,E.jsxs)(t.h4,{id:`options-5`,children:[`Options`,(0,E.jsx)(t.a,{className:`header-link`,href:`#options-5`,children:`#`})]}),`
+`,(0,E.jsxs)(t.p,{children:[`You can configure `,(0,E.jsx)(t.code,{children:`requiresOtherClause`}),` to control whether `,(0,E.jsx)(t.code,{children:`select`}),`, `,(0,E.jsx)(t.code,{children:`plural`}),`, and `,(0,E.jsx)(t.code,{children:`selectordinal`}),` arguments must include an `,(0,E.jsx)(t.code,{children:`other`}),` clause (all default to `,(0,E.jsx)(t.code,{children:`true`}),`, matching ICU MessageFormat). Pass a boolean to toggle all three, or an object to disable specific argument types:`]}),`
+`,(0,E.jsx)(t.pre,{className:`language-js`,children:(0,E.jsxs)(t.code,{className:`language-js code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword module`,children:`export`}),` `,(0,E.jsx)(t.span,{className:`token keyword module`,children:`default`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`[`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`plugins`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`      formatjs`,(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`rules`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`      `,(0,E.jsx)(t.span,{className:`token string-property property`,children:`'formatjs/no-invalid-icu'`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`[`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`        `,(0,E.jsx)(t.span,{className:`token string`,children:`'error'`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`        `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`          `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`requiresOtherClause`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`            `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`select`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token boolean`,children:`false`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`            `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`plural`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token boolean`,children:`true`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`            `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`selectordinal`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token boolean`,children:`true`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`          `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`        `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`      `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`]`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token punctuation`,children:`]`}),`
+`]})]})}),`
 `,(0,E.jsxs)(t.h3,{id:`no-id`,children:[(0,E.jsx)(t.code,{children:`no-id`}),(0,E.jsx)(t.a,{className:`header-link`,href:`#no-id`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`This bans explicit ID in `,(0,E.jsx)(t.code,{children:`MessageDescriptor`}),`.`]}),`
 `,(0,E.jsxs)(t.h4,{id:`why-17`,children:[`Why`,(0,E.jsx)(t.a,{className:`header-link`,href:`#why-17`,children:`#`})]}),`
@@ -11936,7 +11958,7 @@ Complexity is determined by how many strings are produced when we try to flatten
 `})})}),`
 `,(0,E.jsxs)(t.p,{children:[`has the complexity of 2 because flattening the plural selector results in 2 sentences: `,(0,E.jsx)(t.code,{children:`I have a dog`}),` & `,(0,E.jsx)(t.code,{children:`I have many dogs`}),`.
 Default complexity limit is 20 (using `,(0,E.jsx)(t.a,{href:`https://help.smartling.com/hc/en-us/articles/360008030994-ICU-MessageFormat`,children:`Smartling as a reference`}),`)`]}),`
-`,(0,E.jsxs)(t.h4,{id:`options-5`,children:[`Options`,(0,E.jsx)(t.a,{className:`header-link`,href:`#options-5`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h4,{id:`options-6`,children:[`Options`,(0,E.jsx)(t.a,{className:`header-link`,href:`#options-6`,children:`#`})]}),`
 `,(0,E.jsx)(t.pre,{className:`language-js`,children:(0,E.jsxs)(t.code,{className:`language-js code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword module`,children:`export`}),` `,(0,E.jsx)(t.span,{className:`token keyword module`,children:`default`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`[`}),`
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`  `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[`    `,(0,E.jsx)(t.span,{className:`token literal-property property`,children:`plugins`}),(0,E.jsx)(t.span,{className:`token operator`,children:`:`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`
@@ -12147,7 +12169,7 @@ Mixed catalogs and inline calls that need an explicit empty contract use
 `,(0,E.jsx)(t.p,{children:`Types include arguments from every ICU branch. Incompatible uses of the same
 argument produce a diagnostic instead of a fix. Generated properties are readonly;
 this does not freeze objects at runtime.`}),`
-`,(0,E.jsxs)(t.h3,{id:`options-6`,children:[`Options`,(0,E.jsx)(t.a,{className:`header-link`,href:`#options-6`,children:`#`})]}),`
+`,(0,E.jsxs)(t.h3,{id:`options-7`,children:[`Options`,(0,E.jsx)(t.a,{className:`header-link`,href:`#options-7`,children:`#`})]}),`
 `,(0,E.jsxs)(t.ul,{children:[`
 `,(0,E.jsxs)(t.li,{children:[(0,E.jsx)(t.strong,{children:(0,E.jsx)(t.code,{children:`generateTypes`})}),` (default `,(0,E.jsx)(t.code,{children:`false`}),`): add types to untyped TypeScript messages.
 Existing typed messages are checked and refreshed even when this is off.`]}),`
