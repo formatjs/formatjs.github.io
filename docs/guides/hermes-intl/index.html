@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-CuBLdqPA.js"></script>
+    <script type="module" crossorigin src="/assets/index-ByCrQb0b.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Dc90bTuE.css">
   </head>
   <body>
@@ -82,8 +82,22 @@ register with Hermes&#x27; extension system so installation runs before scripts.
 <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">hermesc</code> version used by your runtime. Evaluate that bytecode into a setup object,
 then call <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">formatjs::installIntl(runtime, extensions)</code>.</p>
 <h2 id="temporal" class="text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Temporal<a href="#temporal" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
-<p class="mb-4 leading-7 text-gray-300">The SDK also supplies Rust-backed <a href="/docs/polyfills/temporal" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">Temporal</a>. Link its
-adapter alongside Intl, then install both before application scripts:</p>
+<p class="mb-4 leading-7 text-gray-300">The SDK also supplies Rust-backed <a href="/docs/polyfills/temporal" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">Temporal</a>.</p>
+<p class="mb-4 leading-7 text-gray-300">For React Native 0.76+ apps using New Architecture and Hermes, install the
+autolinked wrapper package alongside <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">@formatjs/react-native-hermes-intl</code>:</p>
+<pre class="relative group p-5 mb-6 overflow-auto bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token function">npm</span> <span class="token function">install</span> @formatjs/react-native-hermes-intl @formatjs/react-native-hermes-temporal
+</span><span class="code-line"><span class="token builtin class-name">cd</span> ios <span class="token operator">&amp;&amp;</span> pod <span class="token function">install</span>
+</span></code></pre>
+<p class="mb-4 leading-7 text-gray-300">Import Intl first, then Temporal, at the top of your entry point (<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">index.js</code> /
+<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">index.ts</code>) before application code:</p>
+<pre class="relative group p-5 mb-6 overflow-auto bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token keyword">import</span> <span class="token string">&#x27;@formatjs/react-native-hermes-intl&#x27;</span>
+</span><span class="code-line"><span class="token keyword">import</span> <span class="token string">&#x27;@formatjs/react-native-hermes-temporal&#x27;</span>
+</span></code></pre>
+<p class="mb-4 leading-7 text-gray-300">The wrapper reads the device&#x27;s current IANA timezone automatically
+(<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">CFTimeZoneCopySystem</code> on iOS/macOS and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">persist.sys.timezone</code> on Android) and
+installs <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">globalThis.Temporal</code> and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Date.prototype.toTemporalInstant</code>.</p>
+<p class="mb-4 leading-7 text-gray-300">For direct CMake integration, link its adapter alongside Intl, then install both
+before application scripts:</p>
 <pre class="relative group p-5 mb-6 overflow-auto bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token function">formatjs_intl</span><span class="token punctuation">(</span>appmodules<span class="token punctuation">)</span>
 </span><span class="code-line"><span class="token function">formatjs_temporal</span><span class="token punctuation">(</span>appmodules<span class="token punctuation">)</span>
 </span></code></pre>

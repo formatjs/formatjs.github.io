@@ -1845,8 +1845,22 @@ register with Hermes' extension system so installation runs before scripts.`]}),
 `,(0,E.jsx)(t.code,{children:`hermesc`}),` version used by your runtime. Evaluate that bytecode into a setup object,
 then call `,(0,E.jsx)(t.code,{children:`formatjs::installIntl(runtime, extensions)`}),`.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`temporal`,children:[`Temporal`,(0,E.jsx)(t.a,{className:`header-link`,href:`#temporal`,children:`#`})]}),`
-`,(0,E.jsxs)(t.p,{children:[`The SDK also supplies Rust-backed `,(0,E.jsx)(t.a,{href:`/docs/polyfills/temporal`,children:`Temporal`}),`. Link its
-adapter alongside Intl, then install both before application scripts:`]}),`
+`,(0,E.jsxs)(t.p,{children:[`The SDK also supplies Rust-backed `,(0,E.jsx)(t.a,{href:`/docs/polyfills/temporal`,children:`Temporal`}),`.`]}),`
+`,(0,E.jsxs)(t.p,{children:[`For React Native 0.76+ apps using New Architecture and Hermes, install the
+autolinked wrapper package alongside `,(0,E.jsx)(t.code,{children:`@formatjs/react-native-hermes-intl`}),`:`]}),`
+`,(0,E.jsx)(t.pre,{className:`language-sh`,children:(0,E.jsxs)(t.code,{className:`language-sh code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`npm`}),` `,(0,E.jsx)(t.span,{className:`token function`,children:`install`}),` @formatjs/react-native-hermes-intl @formatjs/react-native-hermes-temporal
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token builtin class-name`,children:`cd`}),` ios `,(0,E.jsx)(t.span,{className:`token operator`,children:`&&`}),` pod `,(0,E.jsx)(t.span,{className:`token function`,children:`install`}),`
+`]})]})}),`
+`,(0,E.jsxs)(t.p,{children:[`Import Intl first, then Temporal, at the top of your entry point (`,(0,E.jsx)(t.code,{children:`index.js`}),` /
+`,(0,E.jsx)(t.code,{children:`index.ts`}),`) before application code:`]}),`
+`,(0,E.jsx)(t.pre,{className:`language-ts`,children:(0,E.jsxs)(t.code,{className:`language-ts code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword`,children:`import`}),` `,(0,E.jsx)(t.span,{className:`token string`,children:`'@formatjs/react-native-hermes-intl'`}),`
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword`,children:`import`}),` `,(0,E.jsx)(t.span,{className:`token string`,children:`'@formatjs/react-native-hermes-temporal'`}),`
+`]})]})}),`
+`,(0,E.jsxs)(t.p,{children:[`The wrapper reads the device's current IANA timezone automatically
+(`,(0,E.jsx)(t.code,{children:`CFTimeZoneCopySystem`}),` on iOS/macOS and `,(0,E.jsx)(t.code,{children:`persist.sys.timezone`}),` on Android) and
+installs `,(0,E.jsx)(t.code,{children:`globalThis.Temporal`}),` and `,(0,E.jsx)(t.code,{children:`Date.prototype.toTemporalInstant`}),`.`]}),`
+`,(0,E.jsx)(t.p,{children:`For direct CMake integration, link its adapter alongside Intl, then install both
+before application scripts:`}),`
 `,(0,E.jsx)(t.pre,{className:`language-cmake`,children:(0,E.jsxs)(t.code,{className:`language-cmake code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`formatjs_intl`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`(`}),`appmodules`,(0,E.jsx)(t.span,{className:`token punctuation`,children:`)`}),`
 `]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`formatjs_temporal`}),(0,E.jsx)(t.span,{className:`token punctuation`,children:`(`}),`appmodules`,(0,E.jsx)(t.span,{className:`token punctuation`,children:`)`}),`
 `]})]})}),`
@@ -6708,6 +6722,9 @@ calendars in JavaScript.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`installation`,children:[`Installation`,(0,E.jsx)(t.a,{className:`header-link`,href:`#installation`,children:`#`})]}),`
 `,(0,E.jsx)(t.pre,{className:`language-sh`,children:(0,E.jsx)(t.code,{className:`language-sh code-highlight`,children:(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`npm`}),` `,(0,E.jsx)(t.span,{className:`token function`,children:`install`}),` @formatjs/temporal
 `]})})}),`
+`,(0,E.jsxs)(t.p,{children:[`For React Native apps on Hermes (0.76+ with New Architecture), use the native
+Rust-backed `,(0,E.jsx)(t.code,{children:`@formatjs/react-native-hermes-temporal`}),` wrapper instead; see the
+`,(0,E.jsx)(t.a,{href:`/docs/guides/hermes-intl#temporal`,children:`Hermes Intl and Temporal guide`}),`.`]}),`
 `,(0,E.jsx)(t.p,{children:`Import the namespace without changing globals:`}),`
 `,(0,E.jsx)(t.pre,{className:`language-ts`,children:(0,E.jsxs)(t.code,{className:`language-ts code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword`,children:`import`}),` `,(0,E.jsx)(t.span,{className:`token punctuation`,children:`{`}),`Temporal`,(0,E.jsx)(t.span,{className:`token punctuation`,children:`}`}),` `,(0,E.jsx)(t.span,{className:`token keyword`,children:`from`}),` `,(0,E.jsx)(t.span,{className:`token string`,children:`'@formatjs/temporal'`}),`
 `]}),(0,E.jsx)(t.span,{className:`code-line`,children:`
