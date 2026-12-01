@@ -1779,11 +1779,24 @@ a more open environment.`]})}),`
 `]})]})})]})]})]})}function Ye(e={}){let{wrapper:t}={...k(),...e.components};return t?(0,E.jsx)(t,{...e,children:(0,E.jsx)(Je,{...e})}):Je(e)}function Xe(e,t){throw Error(`Expected `+(t?`component`:`object`)+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}var Ze=c({default:()=>$e});function Qe(e){let t={a:`a`,code:`code`,h2:`h2`,li:`li`,p:`p`,pre:`pre`,span:`span`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...k(),...e.components};return(0,E.jsxs)(E.Fragment,{children:[(0,E.jsx)(t.p,{children:`FormatJS provides twelve Rust-backed Intl APIs for Hermes. Download a prebuilt
 SDK, compile its thin C++ adapter against your runtime's JSI headers, and install
 before application JavaScript. Consumers do not need Rust.`}),`
+`,(0,E.jsxs)(t.h2,{id:`react-native-drop-in`,children:[`React Native (drop-in)`,(0,E.jsx)(t.a,{className:`header-link`,href:`#react-native-drop-in`,children:`#`})]}),`
+`,(0,E.jsx)(t.p,{children:`For React Native 0.76+ apps using New Architecture and Hermes, install the
+autolinked wrapper package:`}),`
+`,(0,E.jsx)(t.pre,{className:`language-sh`,children:(0,E.jsxs)(t.code,{className:`language-sh code-highlight`,children:[(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`npm`}),` `,(0,E.jsx)(t.span,{className:`token function`,children:`install`}),` @formatjs/react-native-hermes-intl
+`]}),(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token builtin class-name`,children:`cd`}),` ios `,(0,E.jsx)(t.span,{className:`token operator`,children:`&&`}),` pod `,(0,E.jsx)(t.span,{className:`token function`,children:`install`}),`
+`]})]})}),`
+`,(0,E.jsxs)(t.p,{children:[`Import it once at the top of your entry point (`,(0,E.jsx)(t.code,{children:`index.js`}),` / `,(0,E.jsx)(t.code,{children:`index.ts`}),`) before
+application code:`]}),`
+`,(0,E.jsx)(t.pre,{className:`language-ts`,children:(0,E.jsx)(t.code,{className:`language-ts code-highlight`,children:(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token keyword`,children:`import`}),` `,(0,E.jsx)(t.span,{className:`token string`,children:`'@formatjs/react-native-hermes-intl'`}),`
+`]})})}),`
+`,(0,E.jsxs)(t.p,{children:[`Gradle and CocoaPods automatically download, SHA-256 verify, and cache the
+matching prebuilt SDK archive for the active platform. Set `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK`}),`
+to use a local or custom-locale SDK build instead.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`choose-a-package`,children:[`Choose a package`,(0,E.jsx)(t.a,{className:`header-link`,href:`#choose-a-package`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[(0,E.jsx)(t.a,{href:`https://github.com/formatjs/formatjs/releases?q=formatjs-hermes-intl`,children:`SDK releases`}),`
 use tags `,(0,E.jsx)(t.code,{children:`formatjs-hermes-intl_v<version>`}),` and include checksums.`]}),`
 `,(0,E.jsxs)(t.table,{children:[(0,E.jsx)(t.thead,{children:(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.th,{children:`Archive`}),(0,E.jsx)(t.th,{children:`Targets`})]})}),(0,E.jsxs)(t.tbody,{children:[(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-desktop.tar.gz`})}),(0,E.jsx)(t.td,{children:`Linux x86_64 GNU, macOS arm64/x86_64`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-android.tar.gz`})}),(0,E.jsx)(t.td,{children:`Android arm64-v8a, x86_64`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-apple.tar.gz`})}),(0,E.jsx)(t.td,{children:`iOS arm64, simulator arm64/x86_64, macOS arm64/x86_64`})]})]})]}),`
-`,(0,E.jsxs)(t.p,{children:[`If release archives are not available yet, use the
+`,(0,E.jsxs)(t.p,{children:[`To build a custom locale subset from source, use the
 `,(0,E.jsx)(t.a,{href:`https://github.com/formatjs/formatjs/tree/main/native/hermes/package#build-from-source`,children:`source build instructions`}),`.
 Windows SDKs are not included.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`install`,children:[`Install`,(0,E.jsx)(t.a,{className:`header-link`,href:`#install`,children:`#`})]}),`
@@ -1872,11 +1885,12 @@ CI links all five prebuilt slices on macOS and runs the host-macOS smoke executa
 `,(0,E.jsxs)(t.p,{children:[`Use `,(0,E.jsx)(t.code,{children:`--//crates/intl_data:locales=\\*`}),` for every CLDR locale. Adding locales requires
 rebuilding the SDK, then rebuilding your app. End users downloading the app do
 not compile anything. Segmenter models and Collator/Locale data remain static.`]}),`
-`,(0,E.jsxs)(t.p,{children:[`DateTimeFormat starts with Gregorian/ISO 8601 and UTC. Optional calendar tables
-and timezone transitions ship as separate SDK resources; locale names and
-patterns are compiled. See the
+`,(0,E.jsxs)(t.p,{children:[`DateTimeFormat compiles static IANA timezone transition tables, calendar tables,
+and selected locale patterns directly into the SDK with no runtime JSON parsing
+or separate data loading step. Runtime timezone overrides remain available via
+`,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`. See the
 `,(0,E.jsx)(t.a,{href:`https://github.com/formatjs/formatjs/tree/main/native/hermes/package`,children:`SDK guide`}),`
-for resource loading and individual installers.`]}),`
+for custom builds and individual installers.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`using-react-intl`,children:[`Using react-intl`,(0,E.jsx)(t.a,{className:`header-link`,href:`#using-react-intl`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Install native Intl before your JavaScript entry point imports `,(0,E.jsx)(t.code,{children:`react-intl`}),`.
 Use `,(0,E.jsx)(t.code,{children:`IntlProvider`}),` and messages normally. We recommend this native SDK for Hermes
