@@ -1855,9 +1855,11 @@ application code (repeated calls on the same runtime are no-ops):`]}),`
 `,(0,E.jsx)(t.code,{children:`formatjs::installIntl(runtime, extensions)`}),`.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`custom-locale-data`,children:[`Custom locale data`,(0,E.jsx)(t.a,{className:`header-link`,href:`#custom-locale-data`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Default SDKs compile Chromium desktop's UI language set (plus regional/script
-variants) and static IANA timezone/calendar tables directly into Rust, with no
-runtime JSON parsing or locale imports. Runtime timezone overrides remain
-available via `,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`.`]}),`
+variants) and static IANA timezone/calendar tables directly into Rust using
+lossless parent-locale diffing, shared sub-map deduplication, and deflate
+compression (~8.6 MB compiled locale packs, decompressed on demand per locale),
+with no runtime JSON parsing or locale imports. Runtime timezone overrides
+remain available via `,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`.`]}),`
 `,(0,E.jsxs)(t.p,{children:[`To ship a custom locale subset (for example `,(0,E.jsx)(t.code,{children:`en,fr`}),`, or `,(0,E.jsx)(t.code,{children:`\\*`}),` for all CLDR
 locales), build an SDK from source using `,(0,E.jsx)(t.code,{children:`--//crates/intl_data:locales=en,fr`}),`
 and point `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK`}),` at the extracted output. See the

@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-DUTLriD2.js"></script>
+    <script type="module" crossorigin src="/assets/index-CvQtQ8Zu.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Dc90bTuE.css">
   </head>
   <body>
@@ -92,9 +92,11 @@ application code (repeated calls on the same runtime are no-ops):</p>
 <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">formatjs::installIntl(runtime, extensions)</code>.</p>
 <h2 id="custom-locale-data" class="text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Custom locale data<a href="#custom-locale-data" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
 <p class="mb-4 leading-7 text-gray-300">Default SDKs compile Chromium desktop&#x27;s UI language set (plus regional/script
-variants) and static IANA timezone/calendar tables directly into Rust, with no
-runtime JSON parsing or locale imports. Runtime timezone overrides remain
-available via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Intl.DateTimeFormat.__addTZData</code>.</p>
+variants) and static IANA timezone/calendar tables directly into Rust using
+lossless parent-locale diffing, shared sub-map deduplication, and deflate
+compression (~8.6 MB compiled locale packs, decompressed on demand per locale),
+with no runtime JSON parsing or locale imports. Runtime timezone overrides
+remain available via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Intl.DateTimeFormat.__addTZData</code>.</p>
 <p class="mb-4 leading-7 text-gray-300">To ship a custom locale subset (for example <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">en,fr</code>, or <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">\*</code> for all CLDR
 locales), build an SDK from source using <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">--//crates/intl_data:locales=en,fr</code>
 and point <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">FORMATJS_HERMES_SDK</code> at the extracted output. See the
