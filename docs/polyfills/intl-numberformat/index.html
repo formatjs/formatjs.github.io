@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-kxPs52uE.js"></script>
+    <script type="module" crossorigin src="/assets/index-D11sCYP-.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Dc90bTuE.css">
   </head>
   <body>
@@ -106,7 +106,9 @@ Number and BigInt inputs keep their existing behavior.</p>
 fraction/significant digits. <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">stripIfInteger</code> removes the fraction only when the
 rounded result is an integer. Exponent notation in input strings retains source
 precision too: <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">nf.format(&#x27;1.20e1&#x27;)</code> returns <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">&quot;12.0&quot;</code>.
-The normal polyfill entry point replaces native implementations missing this behavior.</p>
+Because this is a Stage 3 proposal, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">shouldPolyfill(locale)</code> does not require it by
+default; pass <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">shouldPolyfill(locale, {stage3: true})</code> to detect missing native
+support or import <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">@formatjs/intl-numberformat/polyfill-force.js</code>.</p>
 <h4 id="notation-styles" class="text-xl font-semibold mt-6 mb-2 text-purple-200 hover:[&amp;_.header-link]:visible">Notation Styles<a href="#notation-styles" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h4>
 <ul class="pl-6 mb-4 list-disc marker:text-purple-400 space-y-2">
 <li class="mb-2 text-gray-300"><strong><code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">&#x27;standard&#x27;</code></strong> - Plain notation (default)</li>

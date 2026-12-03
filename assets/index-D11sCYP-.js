@@ -5727,7 +5727,9 @@ Number and BigInt inputs keep their existing behavior.`]}),`
 fraction/significant digits. `,(0,E.jsx)(t.code,{children:`stripIfInteger`}),` removes the fraction only when the
 rounded result is an integer. Exponent notation in input strings retains source
 precision too: `,(0,E.jsx)(t.code,{children:`nf.format('1.20e1')`}),` returns `,(0,E.jsx)(t.code,{children:`"12.0"`}),`.
-The normal polyfill entry point replaces native implementations missing this behavior.`]}),`
+Because this is a Stage 3 proposal, `,(0,E.jsx)(t.code,{children:`shouldPolyfill(locale)`}),` does not require it by
+default; pass `,(0,E.jsx)(t.code,{children:`shouldPolyfill(locale, {stage3: true})`}),` to detect missing native
+support or import `,(0,E.jsx)(t.code,{children:`@formatjs/intl-numberformat/polyfill-force.js`}),`.`]}),`
 `,(0,E.jsxs)(t.h4,{id:`notation-styles`,children:[`Notation Styles`,(0,E.jsx)(t.a,{className:`header-link`,href:`#notation-styles`,children:`#`})]}),`
 `,(0,E.jsxs)(t.ul,{children:[`
 `,(0,E.jsxs)(t.li,{children:[(0,E.jsx)(t.strong,{children:(0,E.jsx)(t.code,{children:`'standard'`})}),` - Plain notation (default)`]}),`
@@ -6118,7 +6120,9 @@ keep their existing behavior.`]}),`
 `,(0,E.jsxs)(t.p,{children:[(0,E.jsx)(t.code,{children:`stripToMinimum`}),` strips source trailing zeros beyond the configured minimum
 fraction/significant digits. Digit maxima still limit precision. `,(0,E.jsx)(t.code,{children:`stripIfInteger`}),`
 strips the fraction when the rounded value is an integer. Both modes are returned
-by `,(0,E.jsx)(t.code,{children:`resolvedOptions()`}),`. The normal polyfill entry point detects missing native support.`]}),`
+by `,(0,E.jsx)(t.code,{children:`resolvedOptions()`}),`. Because this is a Stage 3 proposal, `,(0,E.jsx)(t.code,{children:`shouldPolyfill(locale)`}),`
+does not require it by default; pass `,(0,E.jsx)(t.code,{children:`shouldPolyfill(locale, {stage3: true})`}),` to
+detect missing native support or import `,(0,E.jsx)(t.code,{children:`@formatjs/intl-pluralrules/polyfill-force.js`}),`.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`installation`,children:[`Installation`,(0,E.jsx)(t.a,{className:`header-link`,href:`#installation`,children:`#`})]}),`
 `,(0,E.jsxs)(i,{groupId:`npm`,defaultValue:`npm`,values:[{label:`npm`,value:`npm`},{label:`yarn`,value:`yarn`},{label:`pnpm`,value:`pnpm`}],children:[(0,E.jsx)(r,{value:`npm`,children:(0,E.jsx)(t.pre,{className:`language-sh`,children:(0,E.jsx)(t.code,{className:`language-sh code-highlight`,children:(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`npm`}),` i @formatjs/intl-pluralrules
 `]})})})}),(0,E.jsx)(r,{value:`yarn`,children:(0,E.jsx)(t.pre,{className:`language-sh`,children:(0,E.jsx)(t.code,{className:`language-sh code-highlight`,children:(0,E.jsxs)(t.span,{className:`code-line`,children:[(0,E.jsx)(t.span,{className:`token function`,children:`yarn`}),` `,(0,E.jsx)(t.span,{className:`token function`,children:`add`}),` @formatjs/intl-pluralrules
