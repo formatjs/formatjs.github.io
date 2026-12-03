@@ -1836,7 +1836,7 @@ install both on the JavaScript thread before application scripts:`}),`
 prebuilt archive from
 `,(0,E.jsx)(t.a,{href:`https://github.com/formatjs/formatjs/releases?q=formatjs-hermes-intl`,children:`SDK releases`}),`
 (`,(0,E.jsx)(t.code,{children:`formatjs-hermes-intl_v<version>`}),`):`]}),`
-`,(0,E.jsxs)(t.table,{children:[(0,E.jsx)(t.thead,{children:(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.th,{children:`Archive`}),(0,E.jsx)(t.th,{children:`Targets`})]})}),(0,E.jsxs)(t.tbody,{children:[(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-desktop.tar.gz`})}),(0,E.jsx)(t.td,{children:`Linux x86_64 GNU, macOS arm64/x86_64`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-android.tar.gz`})}),(0,E.jsx)(t.td,{children:`Android arm64-v8a, armeabi-v7a, x86, x86_64`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-apple.tar.gz`})}),(0,E.jsx)(t.td,{children:`iOS arm64, simulator arm64/x86_64, macOS arm64/x86_64`})]})]})]}),`
+`,(0,E.jsxs)(t.table,{children:[(0,E.jsx)(t.thead,{children:(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.th,{children:`Archive`}),(0,E.jsx)(t.th,{children:`Targets`}),(0,E.jsx)(t.th,{children:`Locales`})]})}),(0,E.jsxs)(t.tbody,{children:[(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-desktop.tar.gz`})}),(0,E.jsx)(t.td,{children:`Linux x86_64 GNU, macOS arm64/x86_64`}),(0,E.jsx)(t.td,{children:`Chromium UI (351, default)`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-android.tar.gz`})}),(0,E.jsx)(t.td,{children:`Android arm64-v8a, armeabi-v7a, x86, x86_64`}),(0,E.jsx)(t.td,{children:`Chromium UI (351, default)`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-apple.tar.gz`})}),(0,E.jsx)(t.td,{children:`iOS arm64, simulator arm64/x86_64, macOS arm64/x86_64`}),(0,E.jsx)(t.td,{children:`Chromium UI (351, default)`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-desktop-all-locales.tar.gz`})}),(0,E.jsx)(t.td,{children:`Linux x86_64 GNU, macOS arm64/x86_64`}),(0,E.jsx)(t.td,{children:`All CLDR (657)`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-android-all-locales.tar.gz`})}),(0,E.jsx)(t.td,{children:`Android arm64-v8a, armeabi-v7a, x86, x86_64`}),(0,E.jsx)(t.td,{children:`All CLDR (657)`})]}),(0,E.jsxs)(t.tr,{children:[(0,E.jsx)(t.td,{children:(0,E.jsx)(t.code,{children:`formatjs-hermes-intl-apple-all-locales.tar.gz`})}),(0,E.jsx)(t.td,{children:`iOS arm64, simulator arm64/x86_64, macOS arm64/x86_64`}),(0,E.jsx)(t.td,{children:`All CLDR (657)`})]})]})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Windows SDKs are not included. Extract the archive, export
 `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK`}),` as its absolute path, and link it into an existing CMake
 target that already uses your runtime's JSI headers (CMake 3.17+, C++17 with
@@ -1854,15 +1854,19 @@ application code (repeated calls on the same runtime are no-ops):`]}),`
 `,(0,E.jsx)(t.code,{children:`hermesc`}),`, evaluate it into a setup object, and pass it to
 `,(0,E.jsx)(t.code,{children:`formatjs::installIntl(runtime, extensions)`}),`.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`custom-locale-data`,children:[`Custom locale data`,(0,E.jsx)(t.a,{className:`header-link`,href:`#custom-locale-data`,children:`#`})]}),`
-`,(0,E.jsxs)(t.p,{children:[`Default SDKs compile Chromium desktop's UI language set (plus regional/script
-variants) and static IANA timezone/calendar tables directly into Rust using
-lossless parent-locale diffing, shared sub-map deduplication, and deflate
-compression (~8.6 MB compiled locale packs, decompressed on demand per locale),
-with no runtime JSON parsing or locale imports. Runtime timezone overrides
-remain available via `,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`.`]}),`
-`,(0,E.jsxs)(t.p,{children:[`To ship a custom locale subset (for example `,(0,E.jsx)(t.code,{children:`en,fr`}),`, or `,(0,E.jsx)(t.code,{children:`\\*`}),` for all CLDR
-locales), build an SDK from source using `,(0,E.jsx)(t.code,{children:`--//crates/intl_data:locales=en,fr`}),`
-and point `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK`}),` at the extracted output. See the
+`,(0,E.jsxs)(t.p,{children:[`Default SDKs compile Chromium desktop's UI language set (351 locales, including
+regional/script variants) and static IANA timezone/calendar tables directly into
+Rust using lossless parent-locale diffing, shared sub-map deduplication, and
+deflate compression (~8.55 MB compiled locale packs per ABI, decompressed on
+demand per locale), with no runtime JSON parsing or locale imports. Runtime
+timezone overrides remain available via `,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`.`]}),`
+`,(0,E.jsxs)(t.p,{children:[`If you need all 657 CLDR locales without building from source, use the prebuilt
+`,(0,E.jsx)(t.code,{children:`*-all-locales.tar.gz`}),` archives (~19.95 MB compiled locale packs per ABI). In
+React Native, set `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK_LOCALES=all`}),` before running `,(0,E.jsx)(t.code,{children:`pod install`}),`
+or Gradle so the wrappers download and cache the `,(0,E.jsx)(t.code,{children:`all-locales`}),` variant.`]}),`
+`,(0,E.jsxs)(t.p,{children:[`To ship a custom locale subset (for example `,(0,E.jsx)(t.code,{children:`en,fr`}),`), build an SDK from source
+using `,(0,E.jsx)(t.code,{children:`--//crates/intl_data:locales=en,fr`}),` and point `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK`}),` at
+the extracted output. See the
 `,(0,E.jsx)(t.a,{href:`https://github.com/formatjs/formatjs/tree/main/native/hermes/package#build-from-source`,children:`SDK guide`}),`
 for desktop, Android, and Apple build commands.`]}),`
 `,(0,E.jsxs)(t.h2,{id:`examples`,children:[`Examples`,(0,E.jsx)(t.a,{className:`header-link`,href:`#examples`,children:`#`})]}),`
