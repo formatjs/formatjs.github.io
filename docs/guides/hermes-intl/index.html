@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-CMjznD1y.js"></script>
+    <script type="module" crossorigin src="/assets/index-DSHL977-.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Dc90bTuE.css">
   </head>
   <body>
@@ -95,12 +95,16 @@ application code (repeated calls on the same runtime are no-ops):</p>
 regional/script variants) and static IANA timezone/calendar tables directly into
 Rust using lossless parent-locale diffing, shared sub-map deduplication, and
 deflate compression (~8.55 MB compiled locale packs per ABI, decompressed on
-demand per locale), with no runtime JSON parsing or locale imports. Runtime
-timezone overrides remain available via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Intl.DateTimeFormat.__addTZData</code>.</p>
+demand per locale; ~30 MB total linked binary per ABI on Android / ~31 MB
+installed / ~15 MB compressed download once IANA timezone tables, calendar data,
+collation/segmenter/ICU4X tables, and native code are included), with no runtime
+JSON parsing or locale imports. Runtime timezone overrides remain available via
+<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Intl.DateTimeFormat.__addTZData</code>.</p>
 <p class="mb-4 leading-7 text-gray-300">If you need all 657 CLDR locales without building from source, use the prebuilt
-<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">*-all-locales.tar.gz</code> archives (~19.95 MB compiled locale packs per ABI). In
-React Native, set <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">FORMATJS_HERMES_SDK_LOCALES=all</code> before running <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">pod install</code>
-or Gradle so the wrappers download and cache the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">all-locales</code> variant.</p>
+<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">*-all-locales.tar.gz</code> archives (~19.95 MB compiled locale packs per ABI, ~41 MB
+total linked binary per ABI). In React Native, set
+<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">FORMATJS_HERMES_SDK_LOCALES=all</code> before running <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">pod install</code> or Gradle so the
+wrappers download and cache the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">all-locales</code> variant.</p>
 <p class="mb-4 leading-7 text-gray-300">To ship a custom locale subset (for example <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">en,fr</code>), build an SDK from source
 using <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">--//crates/intl_data:locales=en,fr</code> and point <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">FORMATJS_HERMES_SDK</code> at
 the extracted output. See the

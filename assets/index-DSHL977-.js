@@ -1858,12 +1858,16 @@ application code (repeated calls on the same runtime are no-ops):`]}),`
 regional/script variants) and static IANA timezone/calendar tables directly into
 Rust using lossless parent-locale diffing, shared sub-map deduplication, and
 deflate compression (~8.55 MB compiled locale packs per ABI, decompressed on
-demand per locale), with no runtime JSON parsing or locale imports. Runtime
-timezone overrides remain available via `,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`.`]}),`
+demand per locale; ~30 MB total linked binary per ABI on Android / ~31 MB
+installed / ~15 MB compressed download once IANA timezone tables, calendar data,
+collation/segmenter/ICU4X tables, and native code are included), with no runtime
+JSON parsing or locale imports. Runtime timezone overrides remain available via
+`,(0,E.jsx)(t.code,{children:`Intl.DateTimeFormat.__addTZData`}),`.`]}),`
 `,(0,E.jsxs)(t.p,{children:[`If you need all 657 CLDR locales without building from source, use the prebuilt
-`,(0,E.jsx)(t.code,{children:`*-all-locales.tar.gz`}),` archives (~19.95 MB compiled locale packs per ABI). In
-React Native, set `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK_LOCALES=all`}),` before running `,(0,E.jsx)(t.code,{children:`pod install`}),`
-or Gradle so the wrappers download and cache the `,(0,E.jsx)(t.code,{children:`all-locales`}),` variant.`]}),`
+`,(0,E.jsx)(t.code,{children:`*-all-locales.tar.gz`}),` archives (~19.95 MB compiled locale packs per ABI, ~41 MB
+total linked binary per ABI). In React Native, set
+`,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK_LOCALES=all`}),` before running `,(0,E.jsx)(t.code,{children:`pod install`}),` or Gradle so the
+wrappers download and cache the `,(0,E.jsx)(t.code,{children:`all-locales`}),` variant.`]}),`
 `,(0,E.jsxs)(t.p,{children:[`To ship a custom locale subset (for example `,(0,E.jsx)(t.code,{children:`en,fr`}),`), build an SDK from source
 using `,(0,E.jsx)(t.code,{children:`--//crates/intl_data:locales=en,fr`}),` and point `,(0,E.jsx)(t.code,{children:`FORMATJS_HERMES_SDK`}),` at
 the extracted output. See the
