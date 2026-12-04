@@ -10226,7 +10226,7 @@ hoisting them would change the number printed by `,(0,E.jsx)(t.code,{children:`#
 `]}),`
 `,(0,E.jsxs)(t.h2,{id:`installation`,children:[`Installation`,(0,E.jsx)(t.a,{className:`header-link`,href:`#installation`,children:`#`})]}),`
 `,(0,E.jsxs)(t.p,{children:[`Add `,(0,E.jsx)(t.code,{children:`rules_formatjs`}),` to your `,(0,E.jsx)(t.code,{children:`MODULE.bazel`}),`:`]}),`
-`,(0,E.jsx)(t.pre,{children:(0,E.jsx)(t.code,{className:`language-starlark code-highlight`,children:(0,E.jsx)(t.span,{className:`code-line`,children:`bazel_dep(name = "rules_formatjs", version = "0.1.0")
+`,(0,E.jsx)(t.pre,{children:(0,E.jsx)(t.code,{className:`language-starlark code-highlight`,children:(0,E.jsx)(t.span,{className:`code-line`,children:`bazel_dep(name = "rules_formatjs", version = "0.13.0")
 `})})}),`
 `,(0,E.jsx)(t.p,{children:`Or use a specific commit from GitHub:`}),`
 `,(0,E.jsx)(t.pre,{children:(0,E.jsxs)(t.code,{className:`language-starlark code-highlight`,children:[(0,E.jsx)(t.span,{className:`code-line`,children:`git_override(
