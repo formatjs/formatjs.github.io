@@ -1,4 +1,4 @@
-import{n as e,t}from"./index-frAI6-tC.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[`虽然我们的`,(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`安装`}),`指南可以帮助你快速上手，但本指南将概述你的日常翻译工作流程大致会是什么样子。`]}),`
+import{n as e,t}from"./index-uTVgQoHT.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[`虽然我们的`,(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`安装`}),`指南可以帮助你快速上手，但本指南将概述你的日常翻译工作流程大致会是什么样子。`]}),`
 `,(0,n.jsx)(r.p,{children:`翻译工具和服务分为 2 种类型：`}),`
 `,(0,n.jsxs)(r.ul,{children:[`
 `,(0,n.jsx)(r.li,{children:`在你的计算机本地运行的工具，就像你的 IDE 一样。`}),`
