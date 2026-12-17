@@ -1,0 +1,3 @@
+import{n as e,t}from"./index-CAESMByv.js";var n=e();function r(e){let r={a:`a`,p:`p`,...t(),...e.components};return(0,n.jsxs)(r.p,{children:[`React Intl 11 fue una versión de transición inestable. Actualiza a la última versión de mantenimiento de la serie 12.x
+siguiendo la `,(0,n.jsx)(r.a,{href:`/docs/react-intl/upgrade-guide-12.x`,children:`guía de actualización conjunta de las versiones 11 y 12`}),`.
+Allí se mantienen actualizadas todas las instrucciones de migración.`]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}export{i as default};
