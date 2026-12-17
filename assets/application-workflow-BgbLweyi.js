@@ -1,4 +1,4 @@
-import{n as e,t}from"./index-CuoVpY3b.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`설치`}),` 가이드는 시작하는 데 도움을 주며, 이 가이드는 일상적인 번역 워크플로가 어떤 모습인지 전반적으로 안내합니다.`]}),`
+import{n as e,t}from"./index-frAI6-tC.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`설치`}),` 가이드는 시작하는 데 도움을 주며, 이 가이드는 일상적인 번역 워크플로가 어떤 모습인지 전반적으로 안내합니다.`]}),`
 `,(0,n.jsx)(r.p,{children:`번역 도구와 서비스에는 2가지 유형이 있습니다.`}),`
 `,(0,n.jsxs)(r.ul,{children:[`
 `,(0,n.jsx)(r.li,{children:`IDE처럼 사용자의 컴퓨터에서 로컬로 동작하는 도구`}),`

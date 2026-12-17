@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-CuoVpY3b.js"></script>
+    <script type="module" crossorigin src="/assets/index-frAI6-tC.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -17,7 +17,7 @@
 <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">NSString</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">CFString</code>, and Swift <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">String(format:)</code> on iOS/macOS. No runtime
 dependencies; Rust 1.90 or newer.</p>
 <pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token punctuation">[</span><span class="token table class-name">dependencies</span><span class="token punctuation">]</span>
-</span><span class="code-line"><span class="token key property">formatjs_apple_printf_parser</span> <span class="token punctuation">=</span> <span class="token string">&quot;0.1&quot;</span>
+</span><span class="code-line"><span class="token key property">formatjs_apple_printf_parser</span> <span class="token punctuation">=</span> <span class="token string">&quot;0.2&quot;</span>
 </span></code></pre>
 <pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token keyword">use</span> <span class="token namespace">formatjs_apple_printf_parser<span class="token punctuation">::</span></span><span class="token punctuation">{</span>parse<span class="token punctuation">,</span> <span class="token class-name">Element</span><span class="token punctuation">}</span><span class="token punctuation">;</span>
 </span><span class="code-line">
@@ -50,7 +50,7 @@ ABI differences, plist decoding and plural expansion remain caller concerns.</p>
 <pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line">formatjs verify <span class="token string">&quot;Resources/**/*.xcstrings&quot;</span> <span class="token punctuation">\</span>
 </span><span class="code-line">  --message-syntax apple-printf --structural-equality
 </span></code></pre>
-<p class="mb-4 leading-7 text-gray-300">Apple mode accepts only <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">.xcstrings</code> catalogs, including nested device/plural
+<p class="mb-4 leading-7 text-gray-300">Apple mode accepts <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">.xcstrings</code> catalogs, including nested device/plural
 variants and named substitutions. Source language comes from <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">sourceLanguage</code>;
 source values fall back to string keys when no source localization exists.
 <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">%#@name@</code> and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">%arg</code> resolve through <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">argNum</code> and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">formatSpecifier</code> metadata.
@@ -63,8 +63,8 @@ from source argument specifiers or substitution metadata; plain percentage text
 stays literal. A percent followed by a space is ambiguous and alone does not
 mark a source as formatted. Runtime formatting intent cannot always be inferred.
 Ambiguous root plurals with multiple numeric arguments and nested named
-substitutions fail explicitly. Legacy <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">.strings</code>/<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">.stringsdict</code> and flat JSON
-catalogs are unsupported in Apple mode. See <a href="/docs/tooling/cli#--message-syntax-syntax" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">CLI verification</a>.</p>
+substitutions fail explicitly. Native <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">.strings</code>/<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">.stringsdict</code> resources are also
+supported; flat JSON catalogs are not. See <a href="/docs/tooling/cli#--message-syntax-syntax" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">CLI verification</a>.</p>
 <p class="mb-4 leading-7 text-gray-300">References: <a href="https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Strings/Articles/formatSpecifiers.html" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">Apple format specifiers</a>,
 <a href="https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/printf.3.html" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">Apple printf grammar</a>.
 Tests derive from these references and CoreFoundation&#x27;s parser; Linux tests do

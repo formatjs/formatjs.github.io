@@ -1,4 +1,4 @@
-import{n as e,t}from"./index-CuoVpY3b.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`インストール`}),`ガイドは使い始めるのに役立ちますが、このガイドでは日々の翻訳ワークフローがどのような流れになるかの概要を説明します。`]}),`
+import{n as e,t}from"./index-frAI6-tC.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`インストール`}),`ガイドは使い始めるのに役立ちますが、このガイドでは日々の翻訳ワークフローがどのような流れになるかの概要を説明します。`]}),`
 `,(0,n.jsx)(r.p,{children:`翻訳ツールやサービスには 2 種類あります。`}),`
 `,(0,n.jsxs)(r.ul,{children:[`
 `,(0,n.jsx)(r.li,{children:`IDE のように、お使いのコンピューター上でローカルに動作するツール。`}),`

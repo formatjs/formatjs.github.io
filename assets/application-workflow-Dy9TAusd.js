@@ -1,4 +1,4 @@
-import{n as e,t}from"./index-CuoVpY3b.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[`بينما يساعدك دليل `,(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`التثبيت`}),` على البدء، يمنحك هذا الدليل نظرة عامة على الشكل الذي قد يبدو عليه سير عمل الترجمة اليومي لديك.`]}),`
+import{n as e,t}from"./index-frAI6-tC.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,img:`img`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[`بينما يساعدك دليل `,(0,n.jsx)(r.a,{href:`/docs/getting-started/installation`,children:`التثبيت`}),` على البدء، يمنحك هذا الدليل نظرة عامة على الشكل الذي قد يبدو عليه سير عمل الترجمة اليومي لديك.`]}),`
 `,(0,n.jsx)(r.p,{children:`يوجد نوعان من أدوات وخدمات الترجمة:`}),`
 `,(0,n.jsxs)(r.ul,{children:[`
 `,(0,n.jsx)(r.li,{children:`أدوات تعمل محلياً على جهاز الحاسوب الخاص بك، تماماً مثل بيئة التطوير المتكاملة (IDE).`}),`
