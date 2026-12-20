@@ -1,3 +1,0 @@
-import{n as e,t}from"./index-awfBsjAX.js";var n=e();function r(e){let r={a:`a`,p:`p`,...t(),...e.components};return(0,n.jsxs)(r.p,{children:[`React Intl 11은 다음 버전으로 넘어가는 과정에서 출시된 불안정한 버전입니다.
-`,(0,n.jsx)(r.a,{href:`/docs/react-intl/upgrade-guide-12.x`,children:`11/12 통합 업그레이드 가이드`}),`를 참고해 최신 12.x 패치 버전으로 업그레이드하세요.
-모든 마이그레이션 안내는 해당 가이드에서 관리합니다.`]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}export{i as default};
