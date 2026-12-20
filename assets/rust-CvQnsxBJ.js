@@ -1,0 +1,51 @@
+import{n as e,t}from"./index-BHo0W3qe.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,li:`li`,p:`p`,pre:`pre`,span:`span`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:`FormatJS bietet Rust-Crates für Nachrichtenformatierung, Aushandlung des Gebietsschemas,
+Nachrichtenextraktion, Linting, ICU-Parser, das Parsen der Java-Formatter-Syntax sowie Datums-
+und Uhrzeitoperationen mit Temporal.`}),`
+`,(0,n.jsxs)(r.h2,{id:`crate-auswählen`,children:[`Crate auswählen`,(0,n.jsx)(r.a,{className:`header-link`,href:`#crate-auswählen`,children:`#`})]}),`
+`,(0,n.jsxs)(r.table,{children:[(0,n.jsx)(r.thead,{children:(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.th,{children:`Crate`}),(0,n.jsx)(r.th,{children:`Verwendungszweck`})]})}),(0,n.jsxs)(r.tbody,{children:[(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`/docs/rust/temporal`,children:(0,n.jsx)(r.code,{children:`formatjs_temporal`})})}),(0,n.jsxs)(r.td,{children:[`Typisierte Temporal-Werte, Kalenderberechnungen und IANA-Zeitzonen mit einem `,(0,n.jsx)(r.code,{children:`no_std`}),`-Kern ohne dynamische Speicherzuweisung`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_intl`,children:(0,n.jsx)(r.code,{children:`formatjs_intl`})})}),(0,n.jsx)(r.td,{children:`Deskriptoren auf Anwendungsebene, Übersetzungskataloge, Aushandlung des Gebietsschemas und gemeinsamer Nachrichtencache`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_icu_messageformat`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat`})})}),(0,n.jsx)(r.td,{children:`Grundlegende Formatierung mit ICU MessageFormat und einem pro Aufruf angegebenen Gebietsschema`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_intl_macros`,children:(0,n.jsx)(r.code,{children:`formatjs_intl_macros`})})}),(0,n.jsxs)(r.td,{children:[`Prozedurales Makro für `,(0,n.jsx)(r.code,{children:`formatjs_intl::message_descriptor!`}),`. Anwendungen verwenden in der Regel stattdessen `,(0,n.jsx)(r.code,{children:`formatjs_intl`}),` als Abhängigkeit.`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_icu_messageformat_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat_parser`})})}),(0,n.jsx)(r.td,{children:`Parsen von ICU MessageFormat zu einem stark typisierten AST`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_icu_skeleton_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_skeleton_parser`})})}),(0,n.jsx)(r.td,{children:`Parsen von ICU-Zahlen-, Datums- und Zeitskeletten`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`/docs/rust/linter`,children:(0,n.jsx)(r.code,{children:`formatjs_linter`})})}),(0,n.jsx)(r.td,{children:`Nativer Rust-Linter auf OXC-Basis mit allen 26 FormatJS-Regeln und Autofix`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_cli`,children:(0,n.jsx)(r.code,{children:`formatjs_cli`})})}),(0,n.jsxs)(r.td,{children:[`Extraktion, Kompilierung, Überprüfung und Linting von Nachrichten mit dem Befehl `,(0,n.jsx)(r.code,{children:`formatjs`})]})]})]})]}),`
+`,(0,n.jsxs)(r.p,{children:[`Verwenden Sie `,(0,n.jsx)(r.a,{href:`/docs/rust/intl`,children:(0,n.jsx)(r.code,{children:`formatjs_intl`})}),` für ein Rust-Backend mit Übersetzungskatalogen.
+Verwenden Sie `,(0,n.jsx)(r.a,{href:`/docs/rust/icu-messageformat`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat`})}),`, wenn die
+Nachrichtenauswahl, die Aushandlung des Gebietsschemas und das Laden der Kataloge bereits an
+anderer Stelle erfolgen.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`Verwenden Sie für die printf-Syntax von Android
+`,(0,n.jsx)(r.a,{href:`/docs/tooling/rust-java-printf-parser`,children:(0,n.jsx)(r.code,{children:`formatjs_java_printf_parser`})}),`. Dieses Crate parst die
+Syntax von Java Formatter ohne Abhängigkeit von ICU und ohne Laufzeitwerte zu formatieren. Für
+Foundation-Formate unter iOS und macOS verwenden Sie
+`,(0,n.jsx)(r.a,{href:`/docs/tooling/rust-apple-printf-parser`,children:(0,n.jsx)(r.code,{children:`formatjs_apple_printf_parser`})}),`. Es unterstützt auch
+Objektplatzhalter, Längenmodifikatoren und Argumente für dynamische Breite und Genauigkeit.`]}),`
+`,(0,n.jsxs)(r.h2,{id:`schichten-der-laufzeitumgebung`,children:[`Schichten der Laufzeitumgebung`,(0,n.jsx)(r.a,{className:`header-link`,href:`#schichten-der-laufzeitumgebung`,children:`#`})]}),`
+`,(0,n.jsx)(r.pre,{className:`language-text`,children:(0,n.jsxs)(r.code,{className:`language-text code-highlight`,children:[(0,n.jsx)(r.span,{className:`code-line`,children:`formatjs_intl
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`├── message_descriptor! and stable message IDs
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`├── MessageCatalog and ICU4X locale negotiation
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`├── IntlCache shared across requests
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`└── formatjs_icu_messageformat
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`    ├── ICU MessageFormat parser
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`    ├── ICU skeleton parser
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`    └── ICU4X number, date/time, and plural formatting
+`})]})}),`
+`,(0,n.jsxs)(r.h2,{id:`nachrichten-workflow-in-rust`,children:[`Nachrichten-Workflow in Rust`,(0,n.jsx)(r.a,{className:`header-link`,href:`#nachrichten-workflow-in-rust`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`Deklarieren Sie Nachrichten dort, wo Sie sie verwenden:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-rust`,children:(0,n.jsxs)(r.code,{className:`language-rust code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`use`}),` `,(0,n.jsxs)(r.span,{className:`token namespace`,children:[`formatjs_intl`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`::`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),(0,n.jsx)(r.span,{className:`token class-name`,children:`MessageDescriptor`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),` message_descriptor`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`const`}),` `,(0,n.jsx)(r.span,{className:`token constant`,children:`GREETING`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token class-name`,children:`MessageDescriptor`}),` `,(0,n.jsx)(r.span,{className:`token operator`,children:`=`}),` `,(0,n.jsx)(r.span,{className:`token macro property`,children:`message_descriptor!`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    default_message`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"Hello, {name}!"`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    description`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"Greeting shown after sign-in"`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]})]})}),`
+`,(0,n.jsx)(r.p,{children:`Extrahieren Sie die Deskriptoren mit der nativen CLI:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-sh`,children:(0,n.jsxs)(r.code,{className:`language-sh code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token function`,children:`cargo`}),` `,(0,n.jsx)(r.span,{className:`token function`,children:`install`}),` formatjs_cli
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`formatjs extract `,(0,n.jsx)(r.span,{className:`token string`,children:`"src/**/*.rs"`}),` --out-file messages.json
+`]})]})}),`
+`,(0,n.jsxs)(r.p,{children:[`Wenn Sie `,(0,n.jsx)(r.code,{children:`id`}),` weglassen, generieren das Makro und das Extraktionstool mit
+`,(0,n.jsx)(r.code,{children:`[sha512:contenthash:base64:10]`}),` dieselbe ID. Fügen Sie `,(0,n.jsx)(r.code,{children:`id: "greeting"`}),` hinzu, wenn Ihre
+Anwendung semantische IDs verwendet.`]}),`
+`,(0,n.jsxs)(r.h2,{id:`api-dokumentation`,children:[`API-Dokumentation`,(0,n.jsx)(r.a,{className:`header-link`,href:`#api-dokumentation`,children:`#`})]}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_temporal`,children:(0,n.jsx)(r.code,{children:`formatjs_temporal`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_intl`,children:(0,n.jsx)(r.code,{children:`formatjs_intl`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_icu_messageformat`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_icu_messageformat_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat_parser`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_icu_skeleton_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_skeleton_parser`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_linter`,children:(0,n.jsx)(r.code,{children:`formatjs_linter`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_cli`,children:(0,n.jsx)(r.code,{children:`formatjs_cli`})})}),`
+`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}export{i as default};
