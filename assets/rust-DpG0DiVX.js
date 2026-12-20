@@ -1,0 +1,50 @@
+import{n as e,t}from"./index-BYhftKF9.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,li:`li`,p:`p`,pre:`pre`,span:`span`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:`توفر FormatJS حزم Rust (crates) لتنسيق الرسائل، وتفاوض اللغات المحلية،
+واستخراج الرسائل، والفحص (Linting)، ومحلّلات ICU، وتحليل Java Formatter، وعمليات التاريخ والوقت في Temporal.`}),`
+`,(0,n.jsxs)(r.h2,{id:`اختر-حزمة-crate`,children:[`اختر حزمة (Crate)`,(0,n.jsx)(r.a,{className:`header-link`,href:`#اختر-حزمة-crate`,children:`#`})]}),`
+`,(0,n.jsxs)(r.table,{children:[(0,n.jsx)(r.thead,{children:(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.th,{children:`الحزمة (Crate)`}),(0,n.jsx)(r.th,{children:`الاستخدام`})]})}),(0,n.jsxs)(r.tbody,{children:[(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`/docs/rust/temporal`,children:(0,n.jsx)(r.code,{children:`formatjs_temporal`})})}),(0,n.jsxs)(r.td,{children:[`قيم Temporal ذات أنواع محدّدة، والحسابات التقويمية، والمناطق الزمنية IANA مع نواة `,(0,n.jsx)(r.code,{children:`no_std`}),` خالية من التخصيص`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_intl`,children:(0,n.jsx)(r.code,{children:`formatjs_intl`})})}),(0,n.jsx)(r.td,{children:`واصفات الرسائل على مستوى التطبيق، وفهارس الترجمة، وتفاوض اللغات المحلية، والتخزين المؤقت المشترك للرسائل`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_icu_messageformat`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat`})})}),(0,n.jsx)(r.td,{children:`تنسيق ICU MessageFormat منخفض المستوى مع تمرير اللغة المحلية عند كل استدعاء`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_intl_macros`,children:(0,n.jsx)(r.code,{children:`formatjs_intl_macros`})})}),(0,n.jsxs)(r.td,{children:[`ماكرو إجرائي يُستخدم بواسطة `,(0,n.jsx)(r.code,{children:`formatjs_intl::message_descriptor!`}),`؛ تعتمد التطبيقات عادةً على `,(0,n.jsx)(r.code,{children:`formatjs_intl`}),` بدلاً منه`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_icu_messageformat_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat_parser`})})}),(0,n.jsx)(r.td,{children:`تحليل ICU MessageFormat إلى شجرة AST صارمة الأنواع`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_icu_skeleton_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_skeleton_parser`})})}),(0,n.jsx)(r.td,{children:`تحليل هياكل الأرقام والتاريخ/الوقت في ICU`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`/docs/rust/linter`,children:(0,n.jsx)(r.code,{children:`formatjs_linter`})})}),(0,n.jsx)(r.td,{children:`أداة فحص Rust أصلية مبنية على OXC تتضمن جميع قواعد FormatJS الـ 26 مع الإصلاح التلقائي`})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.a,{href:`https://crates.io/crates/formatjs_cli`,children:(0,n.jsx)(r.code,{children:`formatjs_cli`})})}),(0,n.jsxs)(r.td,{children:[`استخراج الرسائل وتصريفها والتحقق منها وفحصها عبر الأمر `,(0,n.jsx)(r.code,{children:`formatjs`})]})]})]})]}),`
+`,(0,n.jsxs)(r.p,{children:[`استخدم `,(0,n.jsx)(r.a,{href:`/docs/rust/intl`,children:(0,n.jsx)(r.code,{children:`formatjs_intl`})}),` لخادم خلفي بلغة Rust يعتمد على فهارس
+الترجمة. واستخدم
+`,(0,n.jsx)(r.a,{href:`/docs/rust/icu-messageformat`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat`})}),` عندما يكون اختيار
+الرسائل وتفاوض اللغات المحلية وتحميل الفهارس يتم بالفعل في مكان آخر.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`لصيغة printf الخاصة بنظام Android، استخدم
+`,(0,n.jsx)(r.a,{href:`/docs/tooling/rust-java-printf-parser`,children:(0,n.jsx)(r.code,{children:`formatjs_java_printf_parser`})}),`. فهو يحلّل
+صيغة Java Formatter دون الاعتماد على ICU أو تنسيق قيم وقت التشغيل.
+ولصيغ Foundation على iOS/macOS، استخدم
+`,(0,n.jsx)(r.a,{href:`/docs/tooling/rust-apple-printf-parser`,children:(0,n.jsx)(r.code,{children:`formatjs_apple_printf_parser`})}),`، بما في ذلك
+العناصر النائبة للكائنات ومعدّلات الطول ومعاملات العرض والدقة الديناميكية.`]}),`
+`,(0,n.jsxs)(r.h2,{id:`طبقات-بيئة-التشغيل`,children:[`طبقات بيئة التشغيل`,(0,n.jsx)(r.a,{className:`header-link`,href:`#طبقات-بيئة-التشغيل`,children:`#`})]}),`
+`,(0,n.jsx)(r.pre,{className:`language-text`,children:(0,n.jsxs)(r.code,{className:`language-text code-highlight`,children:[(0,n.jsx)(r.span,{className:`code-line`,children:`formatjs_intl
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`├── message_descriptor! and stable message IDs
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`├── MessageCatalog and ICU4X locale negotiation
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`├── IntlCache shared across requests
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`└── formatjs_icu_messageformat
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`    ├── ICU MessageFormat parser
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`    ├── ICU skeleton parser
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`    └── ICU4X number, date/time, and plural formatting
+`})]})}),`
+`,(0,n.jsxs)(r.h2,{id:`سير-عمل-الرسائل-في-rust`,children:[`سير عمل الرسائل في Rust`,(0,n.jsx)(r.a,{className:`header-link`,href:`#سير-عمل-الرسائل-في-rust`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`صرّح عن الرسائل بجوار موضع استخدامها:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-rust`,children:(0,n.jsxs)(r.code,{className:`language-rust code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`use`}),` `,(0,n.jsxs)(r.span,{className:`token namespace`,children:[`formatjs_intl`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`::`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),(0,n.jsx)(r.span,{className:`token class-name`,children:`MessageDescriptor`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),` message_descriptor`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`const`}),` `,(0,n.jsx)(r.span,{className:`token constant`,children:`GREETING`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token class-name`,children:`MessageDescriptor`}),` `,(0,n.jsx)(r.span,{className:`token operator`,children:`=`}),` `,(0,n.jsx)(r.span,{className:`token macro property`,children:`message_descriptor!`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    default_message`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"Hello, {name}!"`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    description`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"Greeting shown after sign-in"`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]})]})}),`
+`,(0,n.jsx)(r.p,{children:`استخرج الواصفات باستخدام أداة CLI الأصلية:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-sh`,children:(0,n.jsxs)(r.code,{className:`language-sh code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token function`,children:`cargo`}),` `,(0,n.jsx)(r.span,{className:`token function`,children:`install`}),` formatjs_cli
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`formatjs extract `,(0,n.jsx)(r.span,{className:`token string`,children:`"src/**/*.rs"`}),` --out-file messages.json
+`]})]})}),`
+`,(0,n.jsxs)(r.p,{children:[`عند حذف `,(0,n.jsx)(r.code,{children:`id`}),`، يولّد كل من الماكرو وأداة الاستخراج المعرّف نفسه باستخدام
+`,(0,n.jsx)(r.code,{children:`[sha512:contenthash:base64:10]`}),`. أضف `,(0,n.jsx)(r.code,{children:`id: "greeting"`}),` عندما يستخدم تطبيقك
+معرّفات دلالية.`]}),`
+`,(0,n.jsxs)(r.h2,{id:`توثيق-واجهة-البرمجة-api`,children:[`توثيق واجهة البرمجة (API)`,(0,n.jsx)(r.a,{className:`header-link`,href:`#توثيق-واجهة-البرمجة-api`,children:`#`})]}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_temporal`,children:(0,n.jsx)(r.code,{children:`formatjs_temporal`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_intl`,children:(0,n.jsx)(r.code,{children:`formatjs_intl`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_icu_messageformat`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_icu_messageformat_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_messageformat_parser`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_icu_skeleton_parser`,children:(0,n.jsx)(r.code,{children:`formatjs_icu_skeleton_parser`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_linter`,children:(0,n.jsx)(r.code,{children:`formatjs_linter`})})}),`
+`,(0,n.jsx)(r.li,{children:(0,n.jsx)(r.a,{href:`https://docs.rs/formatjs_cli`,children:(0,n.jsx)(r.code,{children:`formatjs_cli`})})}),`
+`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}export{i as default};
