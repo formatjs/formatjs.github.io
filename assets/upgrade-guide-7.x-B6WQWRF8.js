@@ -1,0 +1,26 @@
+import{n as e,t}from"./index-CP3Ic-jn.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,p:`p`,pre:`pre`,span:`span`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.h2,{id:`api-の破壊的変更`,children:[`API の破壊的変更`,(0,n.jsx)(r.a,{className:`header-link`,href:`#api-の破壊的変更`,children:`#`})]}),`
+`,(0,n.jsxs)(r.h3,{id:`ポリフィルパッケージを依存関係から削除`,children:[`ポリフィルパッケージを依存関係から削除`,(0,n.jsx)(r.a,{className:`header-link`,href:`#ポリフィルパッケージを依存関係から削除`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`@formatjs/intl-displaynames`}),` と `,(0,n.jsx)(r.code,{children:`@formatjs/intl-listformat`}),` を `,(0,n.jsx)(r.code,{children:`react-intl`}),` の依存関係から削除しました。これによりパッケージサイズが小さくなりますが、対象環境が `,(0,n.jsx)(r.code,{children:`Intl.DisplayNames`}),` や `,(0,n.jsx)(r.code,{children:`Intl.ListFormat`}),` にネイティブで対応していない場合は、これらのポリフィルを別途インストールする必要があります。`]}),`
+`,(0,n.jsxs)(r.h3,{id:`typescript-5-が必須に`,children:[`TypeScript 5 が必須に`,(0,n.jsx)(r.a,{className:`header-link`,href:`#typescript-5-が必須に`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`ポリフィルパッケージの削除に伴い、`,(0,n.jsx)(r.code,{children:`react-intl`}),` は `,(0,n.jsx)(r.code,{children:`Intl.DisplayNames`}),` と `,(0,n.jsx)(r.code,{children:`Intl.ListFormat`}),` のネイティブ TypeScript 型定義に依存するようになりました。これらの型定義は TypeScript 5 以降でのみ利用できます。`]}),`
+`,(0,n.jsx)(r.p,{children:`変更前:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-json`,children:(0,n.jsxs)(r.code,{className:`language-json code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token property`,children:`"devDependencies"`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    `,(0,n.jsx)(r.span,{className:`token property`,children:`"typescript"`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"^4.7"`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),`
+`]})]})}),`
+`,(0,n.jsx)(r.p,{children:`変更後:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-json`,children:(0,n.jsxs)(r.code,{className:`language-json code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token property`,children:`"devDependencies"`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    `,(0,n.jsx)(r.span,{className:`token property`,children:`"typescript"`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"^5.0"`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),`
+`]})]})}),`
+`,(0,n.jsxs)(r.h3,{id:`formatjsecma402-abstract-を直接の依存関係から削除`,children:[(0,n.jsx)(r.code,{children:`@formatjs/ecma402-abstract`}),` を直接の依存関係から削除`,(0,n.jsx)(r.a,{className:`header-link`,href:`#formatjsecma402-abstract-を直接の依存関係から削除`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`react-intl`}),` は `,(0,n.jsx)(r.code,{children:`@formatjs/ecma402-abstract`}),` に直接依存しなくなりました。代わりに TypeScript 標準の `,(0,n.jsx)(r.code,{children:`Intl`}),` 型定義を使います。`,(0,n.jsx)(r.code,{children:`@formatjs/ecma402-abstract`}),` の型を `,(0,n.jsx)(r.code,{children:`react-intl`}),` 経由でインポートしていた場合は、直接インポートしてください。`]}),`
+`,(0,n.jsxs)(r.h2,{id:`新機能`,children:[`新機能`,(0,n.jsx)(r.a,{className:`header-link`,href:`#新機能`,children:`#`})]}),`
+`,(0,n.jsxs)(r.h3,{id:`react-19-のサポート`,children:[`React 19 のサポート`,(0,n.jsx)(r.a,{className:`header-link`,href:`#react-19-のサポート`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`7.0.2 以降、`,(0,n.jsx)(r.code,{children:`react-intl`}),` は React 19 をピア依存関係としてサポートしています。7.1.4 で React のピア依存関係の制約を緩和し、React 19 を含めました。`]}),`
+`,(0,n.jsxs)(r.h3,{id:`フォーマットキー-datetimerange`,children:[`フォーマットキー `,(0,n.jsx)(r.code,{children:`dateTimeRange`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#フォーマットキー-datetimerange`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`7.1.0 以降、新しいフォーマットキー `,(0,n.jsx)(r.code,{children:`dateTimeRange`}),` が `,(0,n.jsx)(r.code,{children:`FormattedDateTimeRange`}),` で使えるようになりました。`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}export{i as default};
