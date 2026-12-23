@@ -1,0 +1,63 @@
+import{n as e,t}from"./index-DCO4QAGT.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,p:`p`,pre:`pre`,span:`span`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`formatjs_apple_printf_parser`}),` analisa as strings de formato do Apple Foundation usadas
+por `,(0,n.jsx)(r.code,{children:`NSString`}),`, `,(0,n.jsx)(r.code,{children:`CFString`}),` e `,(0,n.jsx)(r.code,{children:`String(format:)`}),` do Swift no iOS/macOS. Não há
+dependências em tempo de execução. Exige Rust 1.100 ou posterior.`]}),`
+`,(0,n.jsx)(r.pre,{className:`language-toml`,children:(0,n.jsxs)(r.code,{className:`language-toml code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`[`}),(0,n.jsx)(r.span,{className:`token table class-name`,children:`dependencies`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`]`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token key property`,children:`formatjs_apple_printf_parser`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`=`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`"0.2"`}),`
+`]})]})}),`
+`,(0,n.jsx)(r.pre,{className:`language-rust`,children:(0,n.jsxs)(r.code,{className:`language-rust code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`use`}),` `,(0,n.jsxs)(r.span,{className:`token namespace`,children:[`formatjs_apple_printf_parser`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`::`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`parse`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),` `,(0,n.jsx)(r.span,{className:`token class-name`,children:`Element`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`let`}),` elements `,(0,n.jsx)(r.span,{className:`token operator`,children:`=`}),` `,(0,n.jsx)(r.span,{className:`token function`,children:`parse`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token string`,children:`"Hello %2$@, %1$ld %%"`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token function`,children:`unwrap`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`let`}),` indices`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token class-name`,children:`Vec`}),(0,n.jsx)(r.span,{className:`token operator`,children:`<`}),`_`,(0,n.jsx)(r.span,{className:`token operator`,children:`>`}),` `,(0,n.jsx)(r.span,{className:`token operator`,children:`=`}),` elements`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token function`,children:`iter`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token function`,children:`filter_map`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsxs)(r.span,{className:`token closure-params`,children:[(0,n.jsx)(r.span,{className:`token closure-punctuation punctuation`,children:`|`}),`element`,(0,n.jsx)(r.span,{className:`token closure-punctuation punctuation`,children:`|`})]}),` `,(0,n.jsx)(r.span,{className:`token keyword`,children:`match`}),` element `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    `,(0,n.jsx)(r.span,{className:`token class-name`,children:`Element`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`::`}),(0,n.jsx)(r.span,{className:`token class-name`,children:`Specifier`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`specifier`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),` `,(0,n.jsx)(r.span,{className:`token operator`,children:`=>`}),` specifier`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),`argument`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token function`,children:`map`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsxs)(r.span,{className:`token closure-params`,children:[(0,n.jsx)(r.span,{className:`token closure-punctuation punctuation`,children:`|`}),`argument`,(0,n.jsx)(r.span,{className:`token closure-punctuation punctuation`,children:`|`})]}),` argument`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),`index`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    `,(0,n.jsx)(r.span,{className:`token class-name`,children:`Element`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`::`}),(0,n.jsx)(r.span,{className:`token class-name`,children:`Literal`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`_`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),` `,(0,n.jsx)(r.span,{className:`token operator`,children:`=>`}),` `,(0,n.jsx)(r.span,{className:`token class-name`,children:`None`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token function`,children:`collect`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token macro property`,children:`assert_eq!`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`indices`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`[`}),(0,n.jsx)(r.span,{className:`token number`,children:`2`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),` `,(0,n.jsx)(r.span,{className:`token number`,children:`1`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`]`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`;`}),`
+`]})]})}),`
+`,(0,n.jsxs)(r.p,{children:[`Literais e especificadores tomados por empréstimo mantêm seus intervalos de bytes em
+UTF-8. Os especificadores expõem o texto bruto, as flags, a largura e a precisão fixas
+ou dinâmicas, o comprimento, o tipo de conversão, o caractere original de conversão e o
+índice resolvido do argumento de valor, contado a partir de um. O formato dinâmico
+`,(0,n.jsx)(r.code,{children:`%*.*f`}),` consome primeiro a largura, depois a precisão e por fim o valor. Argumentos
+posicionais permitem reordenação e reutilização. Misturar tipos de indexação, deixar
+lacunas, usar índices zero ou exceder os limites produz erros estruturados. O
+CoreFoundation limita os índices explícitos a 127. A função
+`,(0,n.jsx)(r.code,{children:`parse_specifier(input, first_argument)`}),` analisa um token inicial de um fragmento de
+catálogo, com índices comuns a partir do argumento fornecido. Ela permite lacunas
+posicionais para que o catálogo que contém o fragmento as resolva.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`Aplicam-se os significados do Foundation: `,(0,n.jsx)(r.code,{children:`%@`}),` para objetos, `,(0,n.jsx)(r.code,{children:`%C`}),` para unidades de
+código UTF-16, `,(0,n.jsx)(r.code,{children:`%S`}),` para strings UTF-16, `,(0,n.jsx)(r.code,{children:`%s`}),` para strings de bytes e `,(0,n.jsx)(r.code,{children:`%D/%U/%O`}),` como
+aliases de inteiros de 32 bits. Há suporte aos comprimentos `,(0,n.jsx)(r.code,{children:`hh h l ll q j z t`}),` para
+inteiros e `,(0,n.jsx)(r.code,{children:`l L`}),` para ponto flutuante. Esses significados diferem dos da libc. Os
+especificadores `,(0,n.jsx)(r.code,{children:`%lc/%ls`}),` não são mapeados para UTF-16.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`O parser implementa um subconjunto estrito e documentado. Rejeita `,(0,n.jsx)(r.code,{children:`%n`}),`, referências
+nomeadas de `,(0,n.jsx)(r.code,{children:`.stringsdict`}),` (`,(0,n.jsx)(r.code,{children:`%#@name@`}),`), anotações de privacidade dos logs, agrupamento
+com apóstrofo e comprimentos em conversões de objetos, ponteiros, strings e caracteres.
+Não reproduz o comportamento do Foundation de recorrer ao texto literal em conversões
+malformadas. Os valores em tempo de execução, as diferenças de ABI, a decodificação de
+plists e a expansão de plurais continuam sob responsabilidade de quem faz a chamada.`]}),`
+`,(0,n.jsxs)(r.h2,{id:`validação-de-catálogos-de-tradução`,children:[`Validação de catálogos de tradução`,(0,n.jsx)(r.a,{className:`header-link`,href:`#validação-de-catálogos-de-tradução`,children:`#`})]}),`
+`,(0,n.jsx)(r.pre,{className:`language-sh`,children:(0,n.jsxs)(r.code,{className:`language-sh code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[`formatjs verify `,(0,n.jsx)(r.span,{className:`token string`,children:`"Resources/**/*.xcstrings"`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`\\`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`  --message-syntax apple-printf --structural-equality
+`})]})}),`
+`,(0,n.jsxs)(r.p,{children:[`O modo Apple aceita catálogos `,(0,n.jsx)(r.code,{children:`.xcstrings`}),`, inclusive variantes aninhadas de
+dispositivo e plural e substituições nomeadas. O idioma de origem vem de
+`,(0,n.jsx)(r.code,{children:`sourceLanguage`}),`. Na ausência de localização de origem, os valores de origem recorrem às
+chaves das strings. Os marcadores `,(0,n.jsx)(r.code,{children:`%#@name@`}),` e `,(0,n.jsx)(r.code,{children:`%arg`}),` são resolvidos pelos metadados
+`,(0,n.jsx)(r.code,{children:`argNum`}),` e `,(0,n.jsx)(r.code,{children:`formatSpecifier`}),`. As categorias de plural podem variar por localidade. As
+ramificações podem omitir o valor do próprio seletor. Cada ramificação preserva os
+requisitos do caso correspondente da origem ou da alternativa `,(0,n.jsx)(r.code,{children:`other`}),` da origem. Os
+tipos e comprimentos dos argumentos e as funções de largura e precisão dinâmicas
+permanecem consistentes. Os catálogos de origem devem identificar os tipos de todas as
+posições de argumentos.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`Os catálogos não têm uma flag explícita de formatação. A validação deduz quais mensagens
+são formatadas a partir dos especificadores de argumentos da origem ou dos metadados de
+substituição. Porcentagens simples permanecem literais. Um sinal de porcentagem seguido
+de um espaço é ambíguo e não basta para marcar a origem como formatada. Nem sempre é
+possível deduzir a intenção de formatar em tempo de execução. Plurais ambíguos na raiz
+com vários argumentos numéricos e substituições nomeadas aninhadas geram falhas
+explícitas. O modo Apple também aceita recursos nativos `,(0,n.jsx)(r.code,{children:`.strings`}),`/`,(0,n.jsx)(r.code,{children:`.stringsdict`}),`, mas não
+catálogos JSON planos. Consulte a `,(0,n.jsx)(r.a,{href:`/docs/tooling/cli#--message-syntax-syntax`,children:`verificação da CLI`}),`.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`Referências: `,(0,n.jsx)(r.a,{href:`https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Strings/Articles/formatSpecifiers.html`,children:`especificadores de formato da Apple`}),`,
+`,(0,n.jsx)(r.a,{href:`https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/printf.3.html`,children:`gramática de printf da Apple`}),`.
+Os testes derivam dessas referências e do parser do CoreFoundation. Os testes no Linux
+não garantem conformidade com o ambiente de execução do Darwin.`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}export{i as default};

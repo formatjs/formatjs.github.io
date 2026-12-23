@@ -1,0 +1,192 @@
+import{n as e,t}from"./index-DCO4QAGT.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,li:`li`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...t(),...e.components},{Admonition:i,IcuEditor:o}=r;return i||a(`Admonition`,!0),o||a(`IcuEditor`,!0),(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:[`إذا كنت تترجم نصوصًا، فستحتاج إلى طريقة تتيح لمترجميك التعبير عن الدقائق الإملائية والنحوية والصرفية الكامنة في كل لغة. ونحن نستخدم `,(0,n.jsx)(r.a,{href:`https://unicode-org.github.io/icu/userguide/format_parse/messages`,children:`صيغة ICU Message`}),`، المستخدمة أيضًا في Java وPHP.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`تأخذ المكتبة `,(0,n.jsx)(r.a,{href:`/docs/intl-messageformat`,children:(0,n.jsx)(r.code,{children:`intl-messageformat`})}),` الرسالة وبيانات الإدخال، وتنشئ سلسلة نصية منسّقة على النحو المناسب. وهذه الميزة مضمَّنة في جميع عمليات التكامل التي نوفّرها.`]}),`
+`,(0,n.jsx)(r.p,{children:`تصف الأقسام التالية صيغة ICU Message، وتوضّح كيفية استخدام هذه الميزات التي توفّرها مكتبات FormatJS:`}),`
+`,(0,n.jsxs)(r.h2,{id:`المبادئ-الأساسية`,children:[`المبادئ الأساسية`,(0,n.jsx)(r.a,{className:`header-link`,href:`#المبادئ-الأساسية`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`أبسط تحويل للرسالة هو سلسلة نصية حرفية.`}),`
+`,(0,n.jsx)(r.pre,{className:`language-html`,children:(0,n.jsx)(r.code,{className:`language-html code-highlight`,children:(0,n.jsx)(r.span,{className:`code-line`,children:`Hello everyone
+`})})}),`
+`,(0,n.jsxs)(r.p,{children:[`تُنفَّذ جميع التحويلات الأخرى باستخدام بدائل تُسمّى "الوسائط" (arguments). وتُحاط هذه الوسائط بأقواس معقوصة (`,(0,n.jsx)(r.code,{children:`{`}),` و`,(0,n.jsx)(r.code,{children:`}`}),`)، وتشير إلى قيمة في بيانات الإدخال.`]}),`
+`,(0,n.jsxs)(r.h2,{id:`الوسيط-البسيط`,children:[`الوسيط البسيط`,(0,n.jsx)(r.a,{className:`header-link`,href:`#الوسيط-البسيط`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يمكنك استخدام الوسيط `,(0,n.jsx)(r.code,{children:`{key}`}),` لوضع قيمة داخل الرسالة. ويُبحث عن المفتاح في بيانات الإدخال، ثم تُدرَج قيمته في السلسلة النصية.`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`Hello {who}`,defaultValues:`{"who": "Minh"}`}),`
+`,(0,n.jsxs)(r.h2,{id:`الوسيط-المنسَّق`,children:[`الوسيط المنسَّق`,(0,n.jsx)(r.a,{className:`header-link`,href:`#الوسيط-المنسَّق`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يمكن أيضًا تنسيق القيم بناءً على نوعها. ولذلك تستخدم الوسيط `,(0,n.jsx)(r.code,{children:`{key, type, format}`}),`.`]}),`
+`,(0,n.jsx)(r.p,{children:`عناصر الوسيط هي:`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`key`}),` هو الموضع الذي توجد فيه البيانات ضمن بيانات الإدخال`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`type`}),` اختياري، ويحدد كيفية تفسير القيمة (انظر أدناه)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`format`}),` اختياري، وهو تدقيق إضافي لطريقة عرض هذا النوع من البيانات`]}),`
+`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`I have {numCats, number} cats.`,defaultValues:`{"numCats": 3}`}),`
+`,(0,n.jsxs)(r.h3,{id:`النوع-number`,children:[`النوع `,(0,n.jsx)(r.code,{children:`number`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#النوع-number`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يُستخدم هذا النوع لتنسيق الأرقام بطريقة تراعي اللغة المحلية. ويفهم القيم التالية للعنصر الاختياري `,(0,n.jsx)(r.code,{children:`format`}),` في الوسيط:`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`I have {numCats, number} cats.`,defaultValues:`{"numCats": 3}`}),`
+`,(0,n.jsx)(o,{defaultMessage:`Almost {pctBlack, number, ::percent} of them are black.`,defaultValues:`{"pctBlack": 0.33}`}),`
+`,(0,n.jsxs)(r.p,{children:[`يستخدم داخليًا الواجهة البرمجية Intl.NumberFormat. ويمكنك تعريف قيم مخصّصة للعنصر `,(0,n.jsx)(r.code,{children:`format`}),`، تُمرَّر إلى المُنشئ Intl.NumberFormat.`]}),`
+`,(0,n.jsx)(r.p,{children:`أحيانًا يوفّر تضمين طريقة تنسيق الرقم سياقًا مفيدًا جدًا للمترجمين. لذا ندعم أيضًا هياكل الأرقام في ICU (ICU Number Skeletons) باستخدام الصيغة نفسها:`}),`
+`,(0,n.jsxs)(r.p,{children:[`بالنسبة إلى الوحدات، تحتفظ `,(0,n.jsx)(r.code,{children:`unit/fluid-ounce`}),` و`,(0,n.jsx)(r.code,{children:`unit/kilometer-per-hour`}),` بمعرّف الوحدة الكامل. أما الكتابة القديمة `,(0,n.jsx)(r.code,{children:`measure-unit/volume-fluid-ounce`}),` فتتضمن بدلًا من ذلك بادئة للنوع.`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`The price of this bagel is {num, number, ::sign-always compact-short currency/GBP}`,defaultValues:`{"num": 10}`}),`
+`,(0,n.jsxs)(r.p,{children:[`يمكنك قراءة المزيد عن هذا `,(0,n.jsx)(r.a,{href:`https://unicode-org.github.io/icu/userguide/format_parse/numbers/skeletons.html`,children:`هنا`}),`.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`للتحكم الدقيق في دقة الكسور العشرية، يمكنك استخدام رمزي دقة الكسور (Fraction Precision) `,(0,n.jsx)(r.code,{children:`#`}),` و`,(0,n.jsx)(r.code,{children:`0`}),`، اللذين يحددان عدد المنازل العشرية المعروضة:`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`The duration is {num, number, ::.##} seconds`,defaultValues:`{"num": 123.456789}`}),`
+`,(0,n.jsxs)(r.p,{children:[`لاحظ أن الرمز `,(0,n.jsx)(r.code,{children:`#`}),` لا يعرض الأصفار اللاحقة، كما يظهر في هذا المثال:`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`The duration is {num, number, ::.##} seconds`,defaultValues:`{"num": 123}`}),`
+`,(0,n.jsxs)(r.p,{children:[`لعرض الأصفار اللاحقة، استخدم الرمز `,(0,n.jsx)(r.code,{children:`0`}),`:`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`The very precise number is {num, number, ::.00}`,defaultValues:`{"num": 123.4}`}),`
+`,(0,n.jsxs)(r.p,{children:[`لمزيد من التفاصيل، راجع `,(0,n.jsx)(r.a,{href:`https://unicode-org.github.io/icu/userguide/format_parse/numbers/skeletons.html#fraction-precision`,children:`دقة الكسور (Fraction Precision)`}),`.`]}),`
+`,(0,n.jsxs)(r.h3,{id:`النوع-date`,children:[`النوع `,(0,n.jsx)(r.code,{children:`date`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#النوع-date`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`يُستخدم هذا النوع لتنسيق التواريخ بطريقة تراعي اللغة المحلية. ويفهم القيم التالية لعنصر التنسيق الاختياري في الوسيط:`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`short`}),` يُستخدم لتنسيق التواريخ بأقصر طريقة ممكنة`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`medium`}),` يُستخدم لتنسيق التواريخ مع تمثيل نصي قصير للشهر`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`long`}),` يُستخدم لتنسيق التواريخ مع تمثيل نصي طويل للشهر`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`full`}),` يُستخدم لتنسيق التواريخ بأكبر قدر من التفاصيل`]}),`
+`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`Sale begins {start, date, medium}`,defaultValues:`{"start": 1705024329653}`}),`
+`,(0,n.jsxs)(r.p,{children:[`يستخدم داخليًا الواجهة البرمجية `,(0,n.jsx)(r.code,{children:`Intl.DateTimeFormat`}),`. ويمكنك تعريف قيم مخصّصة لعنصر التنسيق، تُمرَّر إلى المُنشئ `,(0,n.jsx)(r.code,{children:`Intl.DateTimeFormat`}),`.`]}),`
+`,(0,n.jsxs)(r.h3,{id:`النوع-time`,children:[`النوع `,(0,n.jsx)(r.code,{children:`time`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#النوع-time`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`يُستخدم هذا النوع لتنسيق الأوقات بطريقة تراعي اللغة المحلية. ويفهم القيم التالية لعنصر التنسيق الاختياري في الوسيط:`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`short`}),` يُستخدم لتنسيق الأوقات بالساعات والدقائق`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`medium`}),` يُستخدم لتنسيق الأوقات بالساعات والدقائق والثواني`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`long`}),` يُستخدم لتنسيق الأوقات بالساعات والدقائق والثواني والمنطقة الزمنية`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`full`}),` مماثل لـ long`]}),`
+`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`Coupon expires at {expire, time, short}`,defaultValues:`{"expire": 1662684029921}`}),`
+`,(0,n.jsxs)(r.p,{children:[`يستخدم داخليًا الواجهة البرمجية `,(0,n.jsx)(r.code,{children:`Intl.DateTimeFormat`}),`. ويمكنك تعريف قيم مخصّصة لعنصر التنسيق، تُمرَّر إلى المُنشئ `,(0,n.jsx)(r.code,{children:`Intl.DateTimeFormat`}),`.`]}),`
+`,(0,n.jsxs)(r.h3,{id:`هياكل-التاريخ-والوقت-المدعومة`,children:[`هياكل التاريخ والوقت المدعومة`,(0,n.jsx)(r.a,{className:`header-link`,href:`#هياكل-التاريخ-والوقت-المدعومة`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`على غرار النوع `,(0,n.jsx)(r.code,{children:`number`}),`، ندعم أيضًا هياكل التاريخ والوقت في ICU (ICU DateTime skeleton). وتوفّر ICU `,(0,n.jsx)(r.a,{href:`https://unicode-org.github.io/icu/userguide/format_parse/datetime/#date-field-symbol-table`,children:`مجموعة واسعة من الأنماط`}),` لتخصيص تنسيق التاريخ والوقت. غير أنها ليست جميعها متاحة عبر واجهة Intl البرمجية في ECMA402. لذلك لا ندعم إلا الأنماط التالية`]}),`
+`,(0,n.jsxs)(r.table,{children:[(0,n.jsx)(r.thead,{children:(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.th,{children:`الرمز`}),(0,n.jsx)(r.th,{children:`المعنى`}),(0,n.jsx)(r.th,{children:`ملاحظات`})]})}),(0,n.jsxs)(r.tbody,{children:[(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`G`}),(0,n.jsx)(r.td,{children:`مُحدِّد الحقبة`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`y`}),(0,n.jsx)(r.td,{children:`السنة`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`M`}),(0,n.jsx)(r.td,{children:`الشهر في السنة`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`L`}),(0,n.jsx)(r.td,{children:`الشهر في السنة (صيغة مستقلة)`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`d`}),(0,n.jsx)(r.td,{children:`اليوم في الشهر`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`E`}),(0,n.jsx)(r.td,{children:`يوم الأسبوع`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`e`}),(0,n.jsx)(r.td,{children:`يوم الأسبوع المحلي`}),(0,n.jsxs)(r.td,{children:[(0,n.jsx)(r.code,{children:`e..eee`}),` غير مدعوم`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`c`}),(0,n.jsx)(r.td,{children:`يوم الأسبوع المحلي (صيغة مستقلة)`}),(0,n.jsxs)(r.td,{children:[(0,n.jsx)(r.code,{children:`c..ccc`}),` غير مدعوم`]})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`a`}),(0,n.jsx)(r.td,{children:`علامة AM/PM`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`h`}),(0,n.jsx)(r.td,{children:`الساعة [1-12]`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`H`}),(0,n.jsx)(r.td,{children:`الساعة [0-23]`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`K`}),(0,n.jsx)(r.td,{children:`الساعة [0-11]`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`k`}),(0,n.jsx)(r.td,{children:`الساعة [1-24]`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`m`}),(0,n.jsx)(r.td,{children:`الدقيقة`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`s`}),(0,n.jsx)(r.td,{children:`الثانية`}),(0,n.jsx)(r.td,{})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:`z`}),(0,n.jsx)(r.td,{children:`المنطقة الزمنية`}),(0,n.jsx)(r.td,{})]})]})]}),`
+`,(0,n.jsxs)(r.h3,{id:`التنسيق-select`,children:[`التنسيق `,(0,n.jsx)(r.code,{children:`{select}`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#التنسيق-select`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يُستخدم `,(0,n.jsx)(r.code,{children:`{key, select, matches}`}),` لاختيار الناتج عبر مطابقة قيمة مع أحد خيارات متعددة. (وهو يشبه عبارة `,(0,n.jsx)(r.code,{children:`switch`}),` المتاحة في بعض لغات البرمجة.) ويُبحث عن `,(0,n.jsx)(r.code,{children:`key`}),` في بيانات الإدخال، ثم تُطابَق القيمة المقابلة مع إحدى `,(0,n.jsx)(r.code,{children:`matches`}),`، ويُعاد `,(0,n.jsx)(r.code,{children:`output`}),` المقابل. ويجب أن يتبع الوسيط `,(0,n.jsx)(r.code,{children:`key`}),` قواعد `,(0,n.jsx)(r.a,{href:`https://www.unicode.org/reports/tr31/#Pattern_Syntax`,children:`Unicode Pattern_Syntax`}),`.`]}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`matches`}),` قائمة من حالات المطابقة المنفردة مفصولة بمسافات، ولكل حالة مطابقة الصيغة `,(0,n.jsx)(r.code,{children:`match {output}`}),`. (وحالة المطابقة تشبه عبارة `,(0,n.jsx)(r.code,{children:`case`}),` في switch الموجودة في بعض لغات البرمجة.) و`,(0,n.jsx)(r.code,{children:`match`}),` قيمة حرفية، فإذا كانت مساوية لقيمة `,(0,n.jsx)(r.code,{children:`key`}),` فسيُستخدم `,(0,n.jsx)(r.code,{children:`output`}),` المقابل.`]}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`output`}),` نفسه رسالة، لذا يمكن أن يكون سلسلة نصية حرفية، أو أن يحتوي أيضًا على وسائط أخرى متداخلة داخله.`]}),`
+`,(0,n.jsxs)(r.p,{children:[`حالة المطابقة `,(0,n.jsx)(r.code,{children:`other`}),` خاصة، وتُستخدم إذا لم يتطابق أي شيء آخر. (وهي تشبه الحالة `,(0,n.jsx)(r.code,{children:`default`}),` في switch الموجودة في بعض لغات البرمجة.) لاحظ أن `,(0,n.jsx)(r.code,{children:`other`}),` تُعامَل بوصفها كلمة مفتاحية محجوزة في نمط المطابقة، وليس بوصفها بحثًا عن متغير، لذا ستعمل دائمًا بوصفها الحالة الاحتياطية حتى لو احتوت بيانات الإدخال لديك على حقل باسم `,(0,n.jsx)(r.code,{children:`other`}),`.`]}),`
+`,(0,n.jsx)(i,{type:`danger`,children:(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`other`}),` مطلوبة وفقًا لتطبيق `,(0,n.jsx)(r.code,{children:`icu4j`}),`. وسنُطلق خطأً إذا استُخدم `,(0,n.jsx)(r.code,{children:`select`}),` دون
+`,(0,n.jsx)(r.code,{children:`other`}),`.`]})}),`
+`,(0,n.jsx)(o,{defaultMessage:`{gender, select,
+  male {He will respond shortly.}
+  female {She will respond shortly.}
+  other {They will respond shortly.}
+}`,defaultValues:`{"gender": "male"}`}),`
+`,(0,n.jsx)(r.p,{children:`إليك مثالًا على الوسائط المتداخلة.`}),`
+`,(0,n.jsx)(o,{defaultMessage:`{isTaxed, select,
+  yes {An additional {tax, number, percent} tax will be collected.}
+  other {No taxes apply.}
+}`,defaultValues:`{"isTaxed": "yes", "tax": 0.4}`}),`
+`,(0,n.jsxs)(r.h3,{id:`التنسيق-plural`,children:[`التنسيق `,(0,n.jsx)(r.code,{children:`{plural}`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#التنسيق-plural`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يُستخدم `,(0,n.jsx)(r.code,{children:`{key, plural, matches}`}),` لاختيار الناتج بناءً على قواعد الجمع في اللغة المحلية الحالية. وهو يشبه كثيرًا التنسيق `,(0,n.jsx)(r.code,{children:`{select}`}),` أعلاه، إلا أن القيمة يُتوقَّع أن تكون رقمًا، وتُربَط بفئة جمع.`]}),`
+`,(0,n.jsx)(r.p,{children:`المطابقة قيمة حرفية، وتُطابَق مع إحدى فئات الجمع هذه. ولا تستخدم جميع اللغات جميع فئات الجمع.`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`zero`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعدد صفري من العناصر. (من أمثلتها العربية واللاتفية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`one`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعنصر واحد (المفرد). وتستخدم لغات كثيرة، وليس جميعها، فئة الجمع هذه. (ولا تستخدم هذه الفئة كثيرٌ من اللغات الآسيوية الشائعة، مثل الصينية واليابانية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`two`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعنصرين (المثنى). (من أمثلتها العربية والويلزية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`few`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعدد قليل من العناصر (القِلّة). ففي بعض اللغات تُستخدم لـ 2-4 عناصر، وفي بعضها لـ 3-10 عناصر، ولدى لغات أخرى قواعد أكثر تعقيدًا.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`many`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعدد أكبر من العناصر. (من أمثلتها العربية والبولندية والروسية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`other`}),`: تُستخدم هذه الفئة إذا لم تطابق القيمة أيًّا من فئات الجمع الأخرى. لاحظ أنها تُستخدم لـ "الجمع" في اللغات (مثل الإنجليزية) التي لديها ثنائية بسيطة من "المفرد" مقابل "الجمع".`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`=value`}),`: يُستخدم لمطابقة قيمة محددة بصرف النظر عن فئات الجمع في اللغة المحلية الحالية.`]}),`
+`]}),`
+`,(0,n.jsx)(i,{type:`info`,children:(0,n.jsxs)(r.p,{children:[`لا تستخدم `,(0,n.jsx)(r.code,{children:`=1`}),` بدلًا من `,(0,n.jsx)(r.code,{children:`one`}),`. فـ `,(0,n.jsx)(r.code,{children:`one`}),` لا تعني دائمًا `,(0,n.jsx)(r.code,{children:`1`}),`، بل تعني `,(0,n.jsx)(r.code,{children:`singular`}),`
+(المفرد)، الذي قد يطابق أكثر من الرقم `,(0,n.jsx)(r.code,{children:`1`}),` في بعض اللغات المحلية. فبعض اللغات
+المحلية تعدّ جميع الأرقام المنتهية بـ `,(0,n.jsx)(r.code,{children:`1`}),` (مثل 1 و11 و111) `,(0,n.jsx)(r.code,{children:`singular`}),`.`]})}),`
+`,(0,n.jsx)(i,{type:`danger`,children:(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`other`}),` مطلوبة وفقًا لتطبيق `,(0,n.jsx)(r.code,{children:`icu4j`}),`. وسنُطلق خطأً إذا استُخدم `,(0,n.jsx)(r.code,{children:`plural`}),` دون
+`,(0,n.jsx)(r.code,{children:`other`}),`.`]})}),`
+`,(0,n.jsx)(o,{defaultMessage:`{itemCount, plural,
+  one {Cart: {itemCount, number} item}
+  other {Cart: {itemCount, number} items}
+}`,defaultValues:`{"itemCount": 123}`}),`
+`,(0,n.jsx)(o,{defaultMessage:`{itemCount, plural,
+  =0 {You have no items.}
+  one {You have {itemCount, number} item.}
+  other {You have {itemCount, number} items.}
+}`,defaultValues:`{"itemCount": 123}`}),`
+`,(0,n.jsxs)(r.p,{children:[`في `,(0,n.jsx)(r.code,{children:`output`}),` الخاص بالمطابقة، يمكنك استخدام الرمز الخاص `,(0,n.jsx)(r.code,{children:`#`}),` بوصفه عنصرًا نائبًا للقيمة الرقمية، وسيُنسَّق كما لو كان `,(0,n.jsx)(r.code,{children:`{key, number}`}),`. وهذا هو الأسلوب الذي نفضّل استخدامه.`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`{itemCount, plural,
+  =0 {You have no items.}
+  one {You have # item.}
+  other {You have # items.}
+}`,defaultValues:`{"itemCount": 123}`}),`
+`,(0,n.jsxs)(r.h3,{id:`التنسيق-selectordinal`,children:[`التنسيق `,(0,n.jsx)(r.code,{children:`{selectordinal}`}),(0,n.jsx)(r.a,{className:`header-link`,href:`#التنسيق-selectordinal`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يُستخدم `,(0,n.jsx)(r.code,{children:`{key, selectordinal, matches}`}),` لاختيار الناتج بناءً على قواعد الجمع الترتيبية (الأول، والثاني، والثالث، وهكذا) في اللغة المحلية الحالية. وهو يشبه كثيرًا التنسيق {plural} أعلاه، إلا أن القيمة تُربَط بفئة جمع ترتيبية.`]}),`
+`,(0,n.jsx)(r.p,{children:`المطابقة قيمة حرفية، وتُطابَق مع إحدى فئات الجمع هذه. ولا تستخدم جميع اللغات جميع فئات الجمع.`}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`zero`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعدد صفري من العناصر. (من أمثلتها العربية واللاتفية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`one`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعنصر واحد. وتستخدم لغات كثيرة، وليس جميعها، فئة الجمع هذه. (ولا تستخدم هذه الفئة كثيرٌ من اللغات الآسيوية الشائعة، مثل الصينية واليابانية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`two`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعنصرين. (من أمثلتها العربية والويلزية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`few`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعدد قليل من العناصر. ففي بعض اللغات تُستخدم لـ 2-4 عناصر، وفي بعضها لـ 3-10 عناصر، ولدى لغات أخرى قواعد أكثر تعقيدًا.`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`many`}),`: تُستخدم هذه الفئة للغات التي لها قواعد نحوية مخصّصة تحديدًا لعدد أكبر من العناصر. (من أمثلتها العربية والبولندية والروسية.)`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`other`}),`: تُستخدم هذه الفئة إذا لم تطابق القيمة أيًّا من فئات الجمع الأخرى. لاحظ أنها تُستخدم لـ "الجمع" في اللغات (مثل الإنجليزية) التي لديها ثنائية بسيطة من "المفرد" مقابل "الجمع".`]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.code,{children:`=value`}),`: يُستخدم لمطابقة قيمة محددة بصرف النظر عن فئات الجمع في اللغة المحلية الحالية.`]}),`
+`]}),`
+`,(0,n.jsx)(i,{type:`danger`,children:(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{children:`other`}),` مطلوبة وفقًا لتطبيق `,(0,n.jsx)(r.code,{children:`icu4j`}),`. وسنُطلق خطأً إذا استُخدم `,(0,n.jsx)(r.code,{children:`selectordinal`}),` دون
+`,(0,n.jsx)(r.code,{children:`other`}),`.`]})}),`
+`,(0,n.jsxs)(r.p,{children:[`في `,(0,n.jsx)(r.code,{children:`output`}),` الخاص بالمطابقة، يمكن استخدام الرمز الخاص `,(0,n.jsx)(r.code,{children:`#`}),` بوصفه عنصرًا نائبًا للقيمة الرقمية، وسيُنسَّق كما لو كان `,(0,n.jsx)(r.code,{children:`{key, number}`}),`.`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`It's my cat's {year, selectordinal,
+  one {#st}
+  two {#nd}
+  few {#rd}
+  other {#th}
+} birthday!`,defaultValues:`{"year": 2}`}),`
+`,(0,n.jsxs)(r.h2,{id:`تنسيق-النص-المنسّق-rich-text`,children:[`تنسيق النص المنسّق (Rich Text)`,(0,n.jsx)(r.a,{className:`header-link`,href:`#تنسيق-النص-المنسّق-rich-text`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`ندعم أيضًا تنسيق النص المنسّق المضمَّن في رسائلنا باستخدام الوسوم. ويتيح هذا للمطورين تضمين أكبر قدر ممكن من النص، حتى لا تُضطر الجمل إلى التجزئة إلى أجزاء.`}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.strong,{children:`ملاحظة: هذه ليست وسوم XML/HTML`})}),`
+`,(0,n.jsxs)(r.h3,{id:`صيغة-الرسالة`,children:[`صيغة الرسالة`,(0,n.jsx)(r.a,{className:`header-link`,href:`#صيغة-الرسالة`,children:`#`})]}),`
+`,(0,n.jsx)(r.pre,{children:(0,n.jsxs)(r.code,{className:`code-highlight`,children:[(0,n.jsx)(r.span,{className:`code-line`,children:`Our price is <boldThis>{price, number, ::currency/USD precision-integer}</boldThis>
+`}),(0,n.jsx)(r.span,{className:`code-line`,children:`with <link>{pct, number, ::percent} discount</link>
+`})]})}),`
+`,(0,n.jsxs)(r.h3,{id:`الاستخدام-في-javascript`,children:[`الاستخدام في JavaScript`,(0,n.jsx)(r.a,{className:`header-link`,href:`#الاستخدام-في-javascript`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`تحتاج إلى توفير دوال معالجة لكل وسم لتحديد طريقة عرضه:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-javascript`,children:(0,n.jsxs)(r.code,{className:`language-javascript code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword module`,children:`import`}),` `,(0,n.jsx)(r.span,{className:`token imports`,children:(0,n.jsx)(r.span,{className:`token maybe-class-name`,children:`IntlMessageFormat`})}),` `,(0,n.jsx)(r.span,{className:`token keyword module`,children:`from`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`'intl-messageformat'`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`const`}),` message `,(0,n.jsx)(r.span,{className:`token operator`,children:`=`}),` `,(0,n.jsx)(r.span,{className:`token keyword`,children:`new`}),` `,(0,n.jsx)(r.span,{className:`token class-name`,children:`IntlMessageFormat`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsxs)(r.span,{className:`token template-string`,children:[(0,n.jsx)(r.span,{className:`token template-punctuation string`,children:"`"}),(0,n.jsx)(r.span,{className:`token string`,children:`Our price is <boldThis>{price, number, ::currency/USD precision-integer}</boldThis> with <link>{pct, number, ::percent} discount</link>`}),(0,n.jsx)(r.span,{className:`token template-punctuation string`,children:"`"})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token string`,children:`'en'`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`const`}),` output `,(0,n.jsx)(r.span,{className:`token operator`,children:`=`}),` message`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token method function property-access`,children:`format`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token literal-property property`,children:`price`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token number`,children:`2`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token literal-property property`,children:`pct`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token number`,children:`0.2`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token comment`,children:`// Handler functions for rich text tags`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token function-variable function`,children:`boldThis`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token parameter`,children:`chunks`}),` `,(0,n.jsx)(r.span,{className:`token arrow operator`,children:`=>`}),` `,(0,n.jsxs)(r.span,{className:`token template-string`,children:[(0,n.jsx)(r.span,{className:`token template-punctuation string`,children:"`"}),(0,n.jsx)(r.span,{className:`token string`,children:`<b>`}),(0,n.jsxs)(r.span,{className:`token interpolation`,children:[(0,n.jsx)(r.span,{className:`token interpolation-punctuation punctuation`,children:"${"}),`chunks`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token method function property-access`,children:`join`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token string`,children:`''`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token interpolation-punctuation punctuation`,children:`}`})]}),(0,n.jsx)(r.span,{className:`token string`,children:`</b>`}),(0,n.jsx)(r.span,{className:`token template-punctuation string`,children:"`"})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token function-variable function`,children:`link`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token parameter`,children:`chunks`}),` `,(0,n.jsx)(r.span,{className:`token arrow operator`,children:`=>`}),` `,(0,n.jsxs)(r.span,{className:`token template-string`,children:[(0,n.jsx)(r.span,{className:`token template-punctuation string`,children:"`"}),(0,n.jsx)(r.span,{className:`token string`,children:`<a href="https://example.com">`}),(0,n.jsxs)(r.span,{className:`token interpolation`,children:[(0,n.jsx)(r.span,{className:`token interpolation-punctuation punctuation`,children:"${"}),`chunks`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token method function property-access`,children:`join`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token string`,children:`''`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),(0,n.jsx)(r.span,{className:`token interpolation-punctuation punctuation`,children:`}`})]}),(0,n.jsx)(r.span,{className:`token string`,children:`</a>`}),(0,n.jsx)(r.span,{className:`token template-punctuation string`,children:"`"})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token console class-name`,children:`console`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`.`}),(0,n.jsx)(r.span,{className:`token method function property-access`,children:`log`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`output`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token comment`,children:`// "<b>$2</b> with <a href="https://example.com">20% discount</a>"`}),`
+`]})]})}),`
+`,(0,n.jsxs)(r.h3,{id:`مثال-react`,children:[`مثال React`,(0,n.jsx)(r.a,{className:`header-link`,href:`#مثال-react`,children:`#`})]}),`
+`,(0,n.jsx)(r.p,{children:`في تطبيقات React، يمكنك إعادة عناصر React من دوال المعالجة:`}),`
+`,(0,n.jsx)(r.pre,{className:`language-tsx`,children:(0,n.jsxs)(r.code,{className:`language-tsx code-highlight`,children:[(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`import`}),` `,(0,n.jsxs)(r.span,{className:`token imports`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),(0,n.jsx)(r.span,{className:`token maybe-class-name`,children:`FormattedMessage`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`})]}),` `,(0,n.jsx)(r.span,{className:`token keyword`,children:`from`}),` `,(0,n.jsx)(r.span,{className:`token string`,children:`'react-intl'`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token keyword`,children:`function`}),` `,(0,n.jsx)(r.span,{className:`token function`,children:`PriceDisplay`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token keyword`,children:`return`}),` `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`(`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`    `,(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`<`}),(0,n.jsx)(r.span,{className:`token class-name`,children:`FormattedMessage`})]}),`
+`]})]}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsxs)(r.span,{className:`token tag`,children:[`      `,(0,n.jsx)(r.span,{className:`token attr-name`,children:`id`}),(0,n.jsxs)(r.span,{className:`token attr-value`,children:[(0,n.jsx)(r.span,{className:`token punctuation attr-equals`,children:`=`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`"`}),`price.message`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`"`})]}),`
+`]})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsxs)(r.span,{className:`token tag`,children:[`      `,(0,n.jsx)(r.span,{className:`token attr-name`,children:`defaultMessage`}),(0,n.jsxs)(r.span,{className:`token attr-value`,children:[(0,n.jsx)(r.span,{className:`token punctuation attr-equals`,children:`=`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`"`}),`Our price is <boldThis>{price, number, ::currency/USD precision-integer}</boldThis> with <link>{pct, number, ::percent} discount</link>`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`"`})]}),`
+`]})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsxs)(r.span,{className:`token tag`,children:[`      `,(0,n.jsx)(r.span,{className:`token attr-name`,children:`values`}),(0,n.jsxs)(r.span,{className:`token script language-javascript`,children:[(0,n.jsx)(r.span,{className:`token script-punctuation punctuation`,children:`=`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`
+`]})]})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsx)(r.span,{className:`token tag`,children:(0,n.jsxs)(r.span,{className:`token script language-javascript`,children:[`        price`,(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token number`,children:`2`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]})})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsx)(r.span,{className:`token tag`,children:(0,n.jsxs)(r.span,{className:`token script language-javascript`,children:[`        pct`,(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` `,(0,n.jsx)(r.span,{className:`token number`,children:`0.2`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]})})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsx)(r.span,{className:`token tag`,children:(0,n.jsxs)(r.span,{className:`token script language-javascript`,children:[`        `,(0,n.jsx)(r.span,{className:`token function-variable function`,children:`boldThis`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` chunks `,(0,n.jsx)(r.span,{className:`token arrow operator`,children:`=>`}),` `,(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`<`}),`b`]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`>`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`chunks`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`</`}),`b`]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`>`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]})})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsx)(r.span,{className:`token tag`,children:(0,n.jsxs)(r.span,{className:`token script language-javascript`,children:[`        `,(0,n.jsx)(r.span,{className:`token function-variable function`,children:`link`}),(0,n.jsx)(r.span,{className:`token operator`,children:`:`}),` chunks `,(0,n.jsx)(r.span,{className:`token arrow operator`,children:`=>`}),` `,(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`<`}),`a`]}),` `,(0,n.jsx)(r.span,{className:`token attr-name`,children:`href`}),(0,n.jsxs)(r.span,{className:`token attr-value`,children:[(0,n.jsx)(r.span,{className:`token punctuation attr-equals`,children:`=`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`"`}),`https://example.com`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`"`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`>`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`{`}),`chunks`,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`</`}),`a`]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`>`})]}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`,`}),`
+`]})})}),(0,n.jsx)(r.span,{className:`code-line`,children:(0,n.jsxs)(r.span,{className:`token tag`,children:[(0,n.jsxs)(r.span,{className:`token script language-javascript`,children:[`      `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`})]}),`
+`]})}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsxs)(r.span,{className:`token tag`,children:[`    `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`/>`})]}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[`  `,(0,n.jsx)(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token punctuation`,children:`}`}),`
+`]}),(0,n.jsx)(r.span,{className:`code-line`,children:`
+`}),(0,n.jsxs)(r.span,{className:`code-line`,children:[(0,n.jsx)(r.span,{className:`token comment`,children:`// Renders: Our price is <b>$2</b> with <a href="https://example.com">20% discount</a>`}),`
+`]})]})}),`
+`,(0,n.jsxs)(i,{type:`info`,title:`سلوك مخصّص`,children:[(0,n.jsxs)(r.p,{children:[`يتطلب تنسيق النص المنسّق دوال معالجة لمعالجة الوسوم. وأسماء
+الوسوم (مثل `,(0,n.jsx)(r.code,{children:`boldThis`}),` و`,(0,n.jsx)(r.code,{children:`link`}),`) اعتباطية، إذ تعرّفها أنت في رسالتك
+وتوفّر دوال المعالجة المقابلة في الكائن `,(0,n.jsx)(r.code,{children:`values`}),`.`]}),(0,n.jsxs)(r.p,{children:[`يمكنك أيضًا ضبط دوال معالجة افتراضية على المستوى العام باستخدام
+الإعداد `,(0,n.jsx)(r.a,{href:`/docs/intl#defaultrichtextelements`,children:`defaultRichTextElements`}),`
+في `,(0,n.jsx)(r.code,{children:`IntlProvider`}),`، حتى لا تضطر إلى تمريرها مع كل رسالة.`]})]}),`
+`,(0,n.jsxs)(r.h2,{id:`الاقتباس--الهروب`,children:[`الاقتباس / الهروب`,(0,n.jsx)(r.a,{className:`header-link`,href:`#الاقتباس--الهروب`,children:`#`})]}),`
+`,(0,n.jsxs)(r.p,{children:[`يمكن استخدام الفاصلة العليا في ASCII `,(0,n.jsx)(r.code,{children:`'`}),` (U+0027) لتهريب محارف الصيغة في الجزء النصي من الرسالة، وهو ما يحاكي `,(0,n.jsx)(r.a,{href:`https://unicode-org.github.io/icu/userguide/format_parse/messages/#quotingescaping`,children:`سلوك الاقتباس/الهروب في ICU`}),`.`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`This is not an interpolation: '{word}`}),`
+`,(0,n.jsx)(o,{defaultMessage:`These are not interpolations: '{word1} {word2}'`}),`
+`,(0,n.jsx)(o,{defaultMessage:`'<notATag>`}),`
+`,(0,n.jsx)(o,{defaultMessage:`'<notATag>hello</notATag>'`}),`
+`,(0,n.jsxs)(r.p,{children:[`تمثّل فاصلتان عُلويّتان متتاليتان في ASCII فاصلةً عليا واحدة في ASCII، على غرار تمثيل `,(0,n.jsx)(r.code,{children:`%%`}),` في `,(0,n.jsx)(r.code,{children:`printf`}),` لمحرف `,(0,n.jsx)(r.code,{children:`%`}),` واحد.
+ومع ذلك، نوصي باستخدام الفاصلة العليا المنحنية `,(0,n.jsx)(r.code,{children:`’`}),` (U+2019) في السلاسل النصية المقروءة للبشر، وعدم استخدام الفاصلة العليا في ASCII `,(0,n.jsx)(r.code,{children:`'`}),`
+(U+0027) إلا في صيغة ICU message.`]}),`
+`,(0,n.jsx)(o,{defaultMessage:`This '{isn''t}' obvious.`})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(r,{...e})}):r(e)}function a(e,t){throw Error(`Expected `+(t?`component`:`object`)+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}export{i as default};
