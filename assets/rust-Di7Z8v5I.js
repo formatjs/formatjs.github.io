@@ -1,0 +1,44 @@
+import{n as e,t}from"./index-Y_J4vS23.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,li:`li`,p:`p`,pre:`pre`,span:`span`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...t(),...e.components};return n.jsxs(n.Fragment,{children:[n.jsx(r.p,{children:`FormatJS は、メッセージのフォーマット、ロケールネゴシエーション、メッセージの抽出、lint、ICU パーサー、Java Formatter の解析、Temporal の日付/時刻の操作のための Rust クレートを提供しています。`}),`
+`,n.jsxs(r.h2,{id:`クレートを選ぶ`,children:[`クレートを選ぶ`,n.jsx(r.a,{className:`header-link`,href:`#クレートを選ぶ`,children:`#`})]}),`
+`,n.jsxs(r.table,{children:[n.jsx(r.thead,{children:n.jsxs(r.tr,{children:[n.jsx(r.th,{children:`クレート`}),n.jsx(r.th,{children:`用途`})]})}),n.jsxs(r.tbody,{children:[n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`/docs/rust/temporal`,children:n.jsx(r.code,{children:`formatjs_temporal`})})}),n.jsxs(r.td,{children:[`型付きの Temporal の値、カレンダーの演算、IANA タイムゾーン。アロケーションを行わない `,n.jsx(r.code,{children:`no_std`}),` のコアを備えています`]})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`https://crates.io/crates/formatjs_intl`,children:n.jsx(r.code,{children:`formatjs_intl`})})}),n.jsx(r.td,{children:`アプリケーションレベルのディスクリプター、翻訳カタログ、ロケールネゴシエーション、共有のメッセージキャッシュ`})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`https://crates.io/crates/formatjs_icu_messageformat`,children:n.jsx(r.code,{children:`formatjs_icu_messageformat`})})}),n.jsx(r.td,{children:`呼び出しごとにロケールを指定する、低レベルの ICU MessageFormat のフォーマット`})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`https://crates.io/crates/formatjs_intl_macros`,children:n.jsx(r.code,{children:`formatjs_intl_macros`})})}),n.jsxs(r.td,{children:[n.jsx(r.code,{children:`formatjs_intl::message_descriptor!`}),` が使用する手続き型マクロ。アプリケーションは通常、代わりに `,n.jsx(r.code,{children:`formatjs_intl`}),` に依存します`]})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`https://crates.io/crates/formatjs_icu_messageformat_parser`,children:n.jsx(r.code,{children:`formatjs_icu_messageformat_parser`})})}),n.jsx(r.td,{children:`ICU MessageFormat を強く型付けされた AST に解析する`})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`https://crates.io/crates/formatjs_icu_skeleton_parser`,children:n.jsx(r.code,{children:`formatjs_icu_skeleton_parser`})})}),n.jsx(r.td,{children:`ICU の数値と日付/時刻のスケルトンの解析`})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`/docs/rust/linter`,children:n.jsx(r.code,{children:`formatjs_linter`})})}),n.jsx(r.td,{children:`FormatJS の全 26 件のルールと自動修正を備えた、OXC ベースのネイティブ Rust リンター`})]}),n.jsxs(r.tr,{children:[n.jsx(r.td,{children:n.jsx(r.a,{href:`https://crates.io/crates/formatjs_cli`,children:n.jsx(r.code,{children:`formatjs_cli`})})}),n.jsxs(r.td,{children:[n.jsx(r.code,{children:`formatjs`}),` コマンドによるメッセージの抽出、コンパイル、検証、lint`]})]})]})]}),`
+`,n.jsxs(r.p,{children:[`翻訳カタログを使う Rust のバックエンドには、`,n.jsx(r.a,{href:`/docs/rust/intl`,children:n.jsx(r.code,{children:`formatjs_intl`})}),` を使用してください。メッセージの選択、ロケールネゴシエーション、カタログの読み込みをすでに別の場所で行っている場合は、
+`,n.jsx(r.a,{href:`/docs/rust/icu-messageformat`,children:n.jsx(r.code,{children:`formatjs_icu_messageformat`})}),` を使用してください。`]}),`
+`,n.jsxs(r.p,{children:[`Android 形式の printf 構文には、
+`,n.jsx(r.a,{href:`/docs/tooling/rust-java-printf-parser`,children:n.jsx(r.code,{children:`formatjs_java_printf_parser`})}),` を使用してください。このクレートは、
+ICU に依存せずに Java Formatter の構文を解析し、ランタイムの値のフォーマットは行いません。
+iOS/macOS の Foundation のフォーマットには、`,n.jsx(r.a,{href:`/docs/tooling/rust-apple-printf-parser`,children:n.jsx(r.code,{children:`formatjs_apple_printf_parser`})}),` を使用してください。オブジェクトのプレースホルダー、長さ修飾子、動的な幅/精度の引数にも対応しています。`]}),`
+`,n.jsxs(r.h2,{id:`ランタイムのレイヤー`,children:[`ランタイムのレイヤー`,n.jsx(r.a,{className:`header-link`,href:`#ランタイムのレイヤー`,children:`#`})]}),`
+`,n.jsx(r.pre,{className:`language-text`,children:n.jsxs(r.code,{className:`language-text code-highlight`,children:[n.jsx(r.span,{className:`code-line`,children:`formatjs_intl
+`}),n.jsx(r.span,{className:`code-line`,children:`├── message_descriptor! and stable message IDs
+`}),n.jsx(r.span,{className:`code-line`,children:`├── MessageCatalog and ICU4X locale negotiation
+`}),n.jsx(r.span,{className:`code-line`,children:`├── IntlCache shared across requests
+`}),n.jsx(r.span,{className:`code-line`,children:`└── formatjs_icu_messageformat
+`}),n.jsx(r.span,{className:`code-line`,children:`    ├── ICU MessageFormat parser
+`}),n.jsx(r.span,{className:`code-line`,children:`    ├── ICU skeleton parser
+`}),n.jsx(r.span,{className:`code-line`,children:`    └── ICU4X number, date/time, and plural formatting
+`})]})}),`
+`,n.jsxs(r.h2,{id:`rust-でのメッセージのワークフロー`,children:[`Rust でのメッセージのワークフロー`,n.jsx(r.a,{className:`header-link`,href:`#rust-でのメッセージのワークフロー`,children:`#`})]}),`
+`,n.jsx(r.p,{children:`メッセージは、それを使う場所のすぐそばで宣言します。`}),`
+`,n.jsx(r.pre,{className:`language-rust`,children:n.jsxs(r.code,{className:`language-rust code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`use`}),` `,n.jsxs(r.span,{className:`token namespace`,children:[`formatjs_intl`,n.jsx(r.span,{className:`token punctuation`,children:`::`})]}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),n.jsx(r.span,{className:`token class-name`,children:`MessageDescriptor`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),` message_descriptor`,n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`
+`}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`const`}),` `,n.jsx(r.span,{className:`token constant`,children:`GREETING`}),n.jsx(r.span,{className:`token punctuation`,children:`:`}),` `,n.jsx(r.span,{className:`token class-name`,children:`MessageDescriptor`}),` `,n.jsx(r.span,{className:`token operator`,children:`=`}),` `,n.jsx(r.span,{className:`token macro property`,children:`message_descriptor!`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    default_message`,n.jsx(r.span,{className:`token punctuation`,children:`:`}),` `,n.jsx(r.span,{className:`token string`,children:`"Hello, {name}!"`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    description`,n.jsx(r.span,{className:`token punctuation`,children:`:`}),` `,n.jsx(r.span,{className:`token string`,children:`"Greeting shown after sign-in"`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]})]})}),`
+`,n.jsx(r.p,{children:`ネイティブ CLI でディスクリプターを抽出します。`}),`
+`,n.jsx(r.pre,{className:`language-sh`,children:n.jsxs(r.code,{className:`language-sh code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token function`,children:`cargo`}),` `,n.jsx(r.span,{className:`token function`,children:`install`}),` formatjs_cli
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`formatjs extract `,n.jsx(r.span,{className:`token string`,children:`"src/**/*.rs"`}),` --out-file messages.json
+`]})]})}),`
+`,n.jsxs(r.p,{children:[n.jsx(r.code,{children:`id`}),` を省略すると、マクロと抽出ツールは
+`,n.jsx(r.code,{children:`[sha512:contenthash:base64:10]`}),` で同じ ID を生成します。アプリケーションで意味のある ID を使う場合は、`,n.jsx(r.code,{children:`id: "greeting"`}),` を追加してください。`]}),`
+`,n.jsxs(r.h2,{id:`api-ドキュメント`,children:[`API ドキュメント`,n.jsx(r.a,{className:`header-link`,href:`#api-ドキュメント`,children:`#`})]}),`
+`,n.jsxs(r.ul,{children:[`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_temporal`,children:n.jsx(r.code,{children:`formatjs_temporal`})})}),`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_intl`,children:n.jsx(r.code,{children:`formatjs_intl`})})}),`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_icu_messageformat`,children:n.jsx(r.code,{children:`formatjs_icu_messageformat`})})}),`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_icu_messageformat_parser`,children:n.jsx(r.code,{children:`formatjs_icu_messageformat_parser`})})}),`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_icu_skeleton_parser`,children:n.jsx(r.code,{children:`formatjs_icu_skeleton_parser`})})}),`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_linter`,children:n.jsx(r.code,{children:`formatjs_linter`})})}),`
+`,n.jsx(r.li,{children:n.jsx(r.a,{href:`https://docs.rs/formatjs_cli`,children:n.jsx(r.code,{children:`formatjs_cli`})})}),`
+`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?n.jsx(i,{...e,children:n.jsx(r,{...e})}):r(e)}export{i as default};

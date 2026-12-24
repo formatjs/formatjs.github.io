@@ -1,0 +1,56 @@
+import{n as e,t}from"./index-Y_J4vS23.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,p:`p`,pre:`pre`,span:`span`,...t(),...e.components};return n.jsxs(n.Fragment,{children:[n.jsxs(r.p,{children:[`تحلّل الحزمة `,n.jsx(r.code,{children:`formatjs_apple_printf_parser`}),` نصوص تنسيق Apple Foundation المستخدمة في
+`,n.jsx(r.code,{children:`NSString`}),` و`,n.jsx(r.code,{children:`CFString`}),` و`,n.jsx(r.code,{children:`String(format:)`}),` في Swift على iOS/macOS. دون اعتماديات
+وقت تشغيل؛ وتتطلب Rust 1.100 أو أحدث.`]}),`
+`,n.jsx(r.pre,{className:`language-toml`,children:n.jsxs(r.code,{className:`language-toml code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`[`}),n.jsx(r.span,{className:`token table class-name`,children:`dependencies`}),n.jsx(r.span,{className:`token punctuation`,children:`]`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token key property`,children:`formatjs_apple_printf_parser`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`=`}),` `,n.jsx(r.span,{className:`token string`,children:`"0.2"`}),`
+`]})]})}),`
+`,n.jsx(r.pre,{className:`language-rust`,children:n.jsxs(r.code,{className:`language-rust code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`use`}),` `,n.jsxs(r.span,{className:`token namespace`,children:[`formatjs_apple_printf_parser`,n.jsx(r.span,{className:`token punctuation`,children:`::`})]}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),`parse`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token class-name`,children:`Element`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`
+`}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`let`}),` elements `,n.jsx(r.span,{className:`token operator`,children:`=`}),` `,n.jsx(r.span,{className:`token function`,children:`parse`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token string`,children:`"Hello %2$@, %1$ld %%"`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`unwrap`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`let`}),` indices`,n.jsx(r.span,{className:`token punctuation`,children:`:`}),` `,n.jsx(r.span,{className:`token class-name`,children:`Vec`}),n.jsx(r.span,{className:`token operator`,children:`<`}),`_`,n.jsx(r.span,{className:`token operator`,children:`>`}),` `,n.jsx(r.span,{className:`token operator`,children:`=`}),` elements`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`iter`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`filter_map`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsxs(r.span,{className:`token closure-params`,children:[n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`}),`element`,n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`})]}),` `,n.jsx(r.span,{className:`token keyword`,children:`match`}),` element `,n.jsx(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    `,n.jsx(r.span,{className:`token class-name`,children:`Element`}),n.jsx(r.span,{className:`token punctuation`,children:`::`}),n.jsx(r.span,{className:`token class-name`,children:`Specifier`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`specifier`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token operator`,children:`=>`}),` specifier`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),`argument`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`map`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsxs(r.span,{className:`token closure-params`,children:[n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`}),`argument`,n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`})]}),` argument`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),`index`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    `,n.jsx(r.span,{className:`token class-name`,children:`Element`}),n.jsx(r.span,{className:`token punctuation`,children:`::`}),n.jsx(r.span,{className:`token class-name`,children:`Literal`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`_`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token operator`,children:`=>`}),` `,n.jsx(r.span,{className:`token class-name`,children:`None`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`collect`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token macro property`,children:`assert_eq!`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`indices`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`[`}),n.jsx(r.span,{className:`token number`,children:`2`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token number`,children:`1`}),n.jsx(r.span,{className:`token punctuation`,children:`]`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]})]})}),`
+`,n.jsxs(r.p,{children:[`تحتفظ النصوص الحرفية المستعارة ومحددات التنسيق بنطاقات البايت لترميز UTF-8. وتكشف محددات التنسيق عن النص
+الخام، والرايات، والعرض والدقة الثابتين أو الديناميكيين، والطول، ونوع التحويل، وحرف التحويل
+الأصلي، ومعامل القيمة المحلول المبدوء بالواحد. يستهلك المحدد الديناميكي `,n.jsx(r.code,{children:`%*.*f`}),`
+العرض، ثم الدقة، ثم القيمة. تدعم المعاملات الموضعية إعادة الترتيب وإعادة
+الاستخدام؛ بينما تُنتج الفهرسة المختلطة والفجوات والفهارس الصفرية والفيض أخطاءً منظّمة.
+يحدّ CoreFoundation الفهارس الصريحة عند 127.
+تحلّل الدالة `,n.jsx(r.code,{children:`parse_specifier(input, first_argument)`}),` رمزاً بادئاً واحداً لأجزاء
+الفهارس، مع بدء الفهارس العادية من المعامل المزوّد. كما تسمح بوجود
+فجوات موضعية ليتولى الفهرس الحاوي حلّها.`]}),`
+`,n.jsxs(r.p,{children:[`تنطبق معاني Foundation: `,n.jsx(r.code,{children:`%@`}),` للكائنات، و`,n.jsx(r.code,{children:`%C`}),` لوحدات ترميز UTF-16، و`,n.jsx(r.code,{children:`%S`}),` لنصوص
+UTF-16، و`,n.jsx(r.code,{children:`%s`}),` لنصوص البايت، و`,n.jsx(r.code,{children:`%D/%U/%O`}),` كأسماء مستعارة للأعداد الصحيحة من 32 بت. كما تُدعم أطوال الأعداد الصحيحة
+`,n.jsx(r.code,{children:`hh h l ll q j z t`}),` وأطوال الفاصلة العائمة `,n.jsx(r.code,{children:`l L`}),`. وتختلف هذه المعاني
+عن libc؛ إذ لا يتم تحويل `,n.jsx(r.code,{children:`%lc/%ls`}),` إلى UTF-16.`]}),`
+`,n.jsxs(r.p,{children:[`ينفّذ المحلّل مجموعة فرعية صارمة وموثّقة. فهو يرفض `,n.jsx(r.code,{children:`%n`}),`، ومراجع
+`,n.jsx(r.code,{children:`.stringsdict`}),` المسمّاة (`,n.jsx(r.code,{children:`%#@name@`}),`)، وتعليقات خصوصية التسجيل، وراية التجميع بالفاصلة العليا،
+والأطوال على تحويلات الكائنات والمؤشرات والنصوص والأحرف. كما لا يحاكي
+البديل الاحتياطي الحرفي في Foundation للتحويلات غير السليمة. وتظل قيم وقت التشغيل
+واختلافات ABI وفك ترميز plist وتوسيع صيغ الجمع من مسؤولية المستدعي.`]}),`
+`,n.jsxs(r.h2,{id:`التحقق-من-فهارس-الترجمة`,children:[`التحقق من فهارس الترجمة`,n.jsx(r.a,{className:`header-link`,href:`#التحقق-من-فهارس-الترجمة`,children:`#`})]}),`
+`,n.jsx(r.pre,{className:`language-sh`,children:n.jsxs(r.code,{className:`language-sh code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[`formatjs verify `,n.jsx(r.span,{className:`token string`,children:`"Resources/**/*.xcstrings"`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`\\`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`  --message-syntax apple-printf --structural-equality
+`})]})}),`
+`,n.jsxs(r.p,{children:[`يقبل وضع Apple فهارس `,n.jsx(r.code,{children:`.xcstrings`}),`، بما في ذلك متغيرات الأجهزة وصيغ الجمع
+المتداخلة والاستبدالات المسمّاة. تُؤخذ اللغة المصدرية من `,n.jsx(r.code,{children:`sourceLanguage`}),`؛
+وتعود القيم المصدرية إلى مفاتيح النصوص كبديل احتياطي عند عدم وجود توطين مصدري.
+يُحل كل من `,n.jsx(r.code,{children:`%#@name@`}),` و`,n.jsx(r.code,{children:`%arg`}),` عبر البيانات الوصفية `,n.jsx(r.code,{children:`argNum`}),` و`,n.jsx(r.code,{children:`formatSpecifier`}),`.
+قد تختلف فئات الجمع حسب اللغة المحلية؛ ويمكن للفروع حذف قيمة المحدّد الخاصة بها.
+يحافظ كل فرع على متطلبات حالته المصدرية المطابقة، أو البديل الاحتياطي المصدري
+`,n.jsx(r.code,{children:`other`}),`. وتبقى أنواع المعاملات وأطوالها وأدوار العرض والدقة الديناميكية
+متسقة. كما يجب أن تحدد الفهارس المصدرية الأنواع لجميع مواضع المعاملات.`]}),`
+`,n.jsxs(r.p,{children:[`لا تحتوي الفهارس على راية تنسيق صريحة. يستنتج التحقق الرسائل المنسّقة
+من محددات المعاملات المصدرية أو البيانات الوصفية للاستبدال؛ بينما يبقى النص العادي للنسب المئوية
+حرفياً. وتُعد علامة النسبة المئوية المتبوعة بمسافة غامضة ولا تكفي وحدها
+لوسم المصدر كرسالة منسّقة. ولا يمكن دائماً استنتاج نية التنسيق في وقت التشغيل.
+تفشل صيغ الجمع الجذرية الغامضة ذات المعاملات الرقمية المتعددة والاستبدالات المسمّاة
+المتداخلة بشكل صريح. كما تُدعم موارد `,n.jsx(r.code,{children:`.strings`}),`/`,n.jsx(r.code,{children:`.stringsdict`}),` الأصلية؛ أما فهارس JSON
+المسطحة فغير مدعومة. راجع `,n.jsx(r.a,{href:`/docs/tooling/cli#--message-syntax-syntax`,children:`التحقق عبر CLI`}),`.`]}),`
+`,n.jsxs(r.p,{children:[`المراجع: `,n.jsx(r.a,{href:`https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Strings/Articles/formatSpecifiers.html`,children:`محددات تنسيق Apple`}),`،
+و`,n.jsx(r.a,{href:`https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/printf.3.html`,children:`قواعد Apple printf`}),`.
+تُشتق الاختبارات من هذه المراجع ومن محلّل CoreFoundation؛ ولا تدّعي اختبارات Linux
+التطابق مع بيئة تشغيل Darwin.`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?n.jsx(i,{...e,children:n.jsx(r,{...e})}):r(e)}export{i as default};
