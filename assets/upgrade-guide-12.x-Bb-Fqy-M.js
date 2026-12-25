@@ -1,0 +1,60 @@
+import{n as e,t}from"./index-DYQJrtix.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,h3:`h3`,p:`p`,pre:`pre`,span:`span`,...t(),...e.components};return n.jsxs(n.Fragment,{children:[n.jsxs(r.h2,{id:`react-intl-12로-업그레이드`,children:[`React Intl 12로 업그레이드`,n.jsx(r.a,{className:`header-link`,href:`#react-intl-12로-업그레이드`,children:`#`})]}),`
+`,n.jsx(r.p,{children:`React Intl 11은 다음 버전으로 넘어가는 과정에서 출시된 불안정한 버전입니다.
+10 또는 11에서 최신 12.x 패치 버전으로 업그레이드하고 TypeScript 5.4 이상을 사용하세요.
+JavaScript의 포맷팅 동작은 바뀌지 않습니다.`}),`
+`,n.jsxs(r.h2,{id:`메시지-타입-생성`,children:[`메시지 타입 생성`,n.jsx(r.a,{className:`header-link`,href:`#메시지-타입-생성`,children:`#`})]}),`
+`,n.jsxs(r.p,{children:[`다음 ESLint 규칙을 활성화하고 `,n.jsx(r.code,{children:`eslint --fix`}),`를 실행하세요.`]}),`
+`,n.jsx(r.pre,{className:`language-json`,children:n.jsxs(r.code,{className:`language-json code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`  `,n.jsx(r.span,{className:`token property`,children:`"rules"`}),n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    `,n.jsx(r.span,{className:`token property`,children:`"formatjs/enforce-message-types"`}),n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`[`}),n.jsx(r.span,{className:`token string`,children:`"error"`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`{`}),n.jsx(r.span,{className:`token property`,children:`"generateTypes"`}),n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token boolean`,children:`true`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`]`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`  `,n.jsx(r.span,{className:`token punctuation`,children:`}`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`}`}),`
+`]})]})}),`
+`,n.jsx(r.p,{children:`이 규칙은 ICU 메시지를 읽고 메시지에 인수 타입을 추가합니다.`}),`
+`,n.jsx(r.pre,{className:`language-tsx`,children:n.jsxs(r.code,{className:`language-tsx code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token comment`,children:`// Before`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`const`}),` items `,n.jsx(r.span,{className:`token operator`,children:`=`}),` `,n.jsx(r.span,{className:`token function`,children:`defineMessage`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),`defaultMessage`,n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token string`,children:`'{count, number} items'`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`
+`}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token comment`,children:`// After autofix`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`const`}),` items `,n.jsx(r.span,{className:`token operator`,children:`=`}),` `,n.jsxs(r.span,{className:`token generic-function`,children:[n.jsx(r.span,{className:`token function`,children:`defineMessage`}),n.jsxs(r.span,{className:`token generic class-name`,children:[n.jsx(r.span,{className:`token operator`,children:`<`}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),n.jsx(r.span,{className:`token keyword`,children:`readonly`}),` count`,n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token builtin`,children:`number`}),` `,n.jsx(r.span,{className:`token operator`,children:`|`}),` bigint`,n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token operator`,children:`>`})]})]}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`  defaultMessage`,n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token string`,children:`'{count, number} items'`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`
+`}),n.jsxs(r.span,{className:`code-line`,children:[`intl`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token method function property-access`,children:`$t`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`items`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`{`}),`count`,n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token number`,children:`2`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token comment`,children:`// OK`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`intl`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token method function property-access`,children:`$t`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`items`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`{`}),`count`,n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token string`,children:`'two'`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token comment`,children:`// Type error`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`intl`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token method function property-access`,children:`$t`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`items`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token comment`,children:`// Type error: count is required`}),`
+`]})]})}),`
+`,n.jsxs(r.p,{children:[`인수가 없는 메시지에는 제네릭이 필요 없습니다. `,n.jsx(r.code,{children:`defineMessage({defaultMessage: 'Hello'})`}),`는 기본적으로 추가 값을 허용하지 않습니다. 자동 수정 시 불필요한 `,n.jsx(r.code,{children:`<{}>`}),`가 제거됩니다.
+인수가 있는 메시지에는 생성된 타입이 필요합니다.
+이전 12.x 패치 버전에서 업그레이드하는 경우에도 마찬가지입니다.`]}),`
+`,n.jsxs(r.p,{children:[`메시지가 변경될 때 타입도 업데이트되도록 규칙을 계속 활성화해 두세요.
+남은 진단 항목은 직접 수정하세요. 지원되는 패턴은 `,n.jsx(r.a,{href:`/docs/tooling/linter#enforce-message-types`,children:`규칙 문서`}),`를
+참고하세요.`]}),`
+`,n.jsxs(r.h2,{id:`호환성이-깨지는-변경-사항-확인`,children:[`호환성이 깨지는 변경 사항 확인`,n.jsx(r.a,{className:`header-link`,href:`#호환성이-깨지는-변경-사항-확인`,children:`#`})]}),`
+`,n.jsxs(r.h3,{id:`메시지-인수를-정의하는-포매터-제네릭`,children:[`메시지 인수를 정의하는 포매터 제네릭`,n.jsx(r.a,{className:`header-link`,href:`#메시지-인수를-정의하는-포매터-제네릭`,children:`#`})]}),`
+`,n.jsxs(r.p,{children:[`이제 `,n.jsx(r.code,{children:`formatMessage`}),`와 `,n.jsx(r.code,{children:`$t`}),`의 첫 번째 제네릭은 ICU 인수를 정의합니다.
+리치 텍스트 출력 타입은 두 번째 제네릭으로 이동했으며 기본값은 `,n.jsx(r.code,{children:`React.ReactNode`}),`입니다.`]}),`
+`,n.jsx(r.pre,{className:`language-tsx`,children:n.jsxs(r.code,{className:`language-tsx code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token comment`,children:`// Before`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`intl`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token property-access`,children:`$t`}),n.jsx(r.span,{className:`token operator`,children:`<`}),n.jsx(r.span,{className:`token maybe-class-name`,children:`React`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token property-access`,children:n.jsx(r.span,{className:`token maybe-class-name`,children:`ReactNode`})}),n.jsx(r.span,{className:`token operator`,children:`>`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`descriptor`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` values`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`
+`}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token comment`,children:`// After`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`intl`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token property-access`,children:`$t`}),n.jsx(r.span,{className:`token operator`,children:`<`}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),`name`,n.jsx(r.span,{className:`token operator`,children:`:`}),` `,n.jsx(r.span,{className:`token maybe-class-name`,children:`MessageValue`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token maybe-class-name`,children:`React`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token property-access`,children:n.jsx(r.span,{className:`token maybe-class-name`,children:`ReactNode`})}),n.jsx(r.span,{className:`token operator`,children:`>`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`descriptor`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` values`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),`
+`]})]})}),`
+`,n.jsxs(r.p,{children:[n.jsx(r.code,{children:`MessageValue`}),`는 `,n.jsx(r.code,{children:`react-intl`}),`에서 가져오세요. 타입이 지정된 `,n.jsx(r.code,{children:`defineMessage`}),` 또는
+`,n.jsx(r.code,{children:`defineMessages`}),`의 결과를 사용하면 설명자가 제네릭을 제공하므로 호출 시 제네릭을 생략하세요.
+타입을 지정하지 않은 일반 설명자에는 여전히 엄격한 검사가 적용되지 않습니다.`]}),`
+`,n.jsxs(r.h3,{id:`헬퍼-반환값의-읽기-전용-전환`,children:[`헬퍼 반환값의 읽기 전용 전환`,n.jsx(r.a,{className:`header-link`,href:`#헬퍼-반환값의-읽기-전용-전환`,children:`#`})]}),`
+`,n.jsxs(r.p,{children:[n.jsx(r.code,{children:`defineMessage`}),` 또는 `,n.jsx(r.code,{children:`defineMessages`}),`의 반환값을 수정하지 말고 새 설명자나 카탈로그를 만드세요.
+이 제약은 TypeScript에만 해당하며,
+런타임에 객체가 동결되지는 않습니다.`]}),`
+`,n.jsxs(r.p,{children:[`인수 타입을 명시하면서 리터럴 ID나 사용자 지정 메타데이터도 유지하려면
+`,n.jsx(r.code,{children:`defineMessage<Values, typeof descriptor>(descriptor)`}),` 또는
+`,n.jsx(r.code,{children:`defineMessages<Contracts, typeof catalog>(catalog)`}),`를 사용하세요. TypeScript는
+첫 번째 제네릭을 지정하면 두 번째 제네릭을 추론할 수 없습니다.`]}),`
+`,n.jsxs(r.p,{children:[`기존 `,n.jsx(r.code,{children:`defineMessages<Key, Descriptor>`}),` 인스턴스화 표현식에는 세 번째 제네릭을 추가해
+`,n.jsx(r.code,{children:`defineMessages<Key, Descriptor, Record<Key, Descriptor>>`}),`와 같이 작성해야 합니다.`]}),`
+`,n.jsxs(r.h3,{id:`타입이-지정된-formattedmessage의-값-검사`,children:[`타입이 지정된 FormattedMessage의 값 검사`,n.jsx(r.a,{className:`header-link`,href:`#타입이-지정된-formattedmessage의-값-검사`,children:`#`})]}),`
+`,n.jsxs(r.p,{children:[n.jsx(r.code,{children:`<FormattedMessage {...items} values={{count: 2}} />`}),`는
+`,n.jsx(r.code,{children:`$t`}),`와 동일한 인수 타입을 검사합니다. 필수 인수가 있으면 `,n.jsx(r.code,{children:`values`}),`가 필요하고, 리치 텍스트 태그에는 콜백이 필요합니다.
+타입이 지정된 설명자의 타입을 `,n.jsx(r.code,{children:`MessageDescriptor`}),`로 넓히면 이러한 검사가 사라지므로 피하세요.`]}),`
+`,n.jsxs(r.p,{children:[`ID만으로 호출하는 경우 필요에 따라
+`,n.jsx(r.a,{href:`/docs/react-intl/api#%EB%93%B1%EB%A1%9D%EB%90%9C-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9D%B8%EC%88%98`,children:`메시지 인수를 등록`}),`할 수 있습니다.`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?n.jsx(i,{...e,children:n.jsx(r,{...e})}):r(e)}export{i as default};
