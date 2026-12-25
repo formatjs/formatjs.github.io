@@ -1,0 +1,56 @@
+import{n as e,t}from"./index-VwdlCgs2.js";var n=e();function r(e){let r={a:`a`,code:`code`,h2:`h2`,p:`p`,pre:`pre`,span:`span`,...t(),...e.components};return n.jsxs(n.Fragment,{children:[n.jsxs(r.p,{children:[n.jsx(r.code,{children:`formatjs_apple_printf_parser`}),`는 iOS/macOS에서 `,n.jsx(r.code,{children:`NSString`}),`, `,n.jsx(r.code,{children:`CFString`}),`, Swift `,n.jsx(r.code,{children:`String(format:)`}),`이
+사용하는 Apple Foundation 포맷 문자열을 파싱합니다. 런타임
+의존성이 없으며 Rust 1.100 이상이 필요합니다.`]}),`
+`,n.jsx(r.pre,{className:`language-toml`,children:n.jsxs(r.code,{className:`language-toml code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`[`}),n.jsx(r.span,{className:`token table class-name`,children:`dependencies`}),n.jsx(r.span,{className:`token punctuation`,children:`]`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token key property`,children:`formatjs_apple_printf_parser`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`=`}),` `,n.jsx(r.span,{className:`token string`,children:`"0.2"`}),`
+`]})]})}),`
+`,n.jsx(r.pre,{className:`language-rust`,children:n.jsxs(r.code,{className:`language-rust code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`use`}),` `,n.jsxs(r.span,{className:`token namespace`,children:[`formatjs_apple_printf_parser`,n.jsx(r.span,{className:`token punctuation`,children:`::`})]}),n.jsx(r.span,{className:`token punctuation`,children:`{`}),`parse`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token class-name`,children:`Element`}),n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`
+`}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`let`}),` elements `,n.jsx(r.span,{className:`token operator`,children:`=`}),` `,n.jsx(r.span,{className:`token function`,children:`parse`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token string`,children:`"Hello %2$@, %1$ld %%"`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`unwrap`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token keyword`,children:`let`}),` indices`,n.jsx(r.span,{className:`token punctuation`,children:`:`}),` `,n.jsx(r.span,{className:`token class-name`,children:`Vec`}),n.jsx(r.span,{className:`token operator`,children:`<`}),`_`,n.jsx(r.span,{className:`token operator`,children:`>`}),` `,n.jsx(r.span,{className:`token operator`,children:`=`}),` elements`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`iter`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`filter_map`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsxs(r.span,{className:`token closure-params`,children:[n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`}),`element`,n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`})]}),` `,n.jsx(r.span,{className:`token keyword`,children:`match`}),` element `,n.jsx(r.span,{className:`token punctuation`,children:`{`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    `,n.jsx(r.span,{className:`token class-name`,children:`Element`}),n.jsx(r.span,{className:`token punctuation`,children:`::`}),n.jsx(r.span,{className:`token class-name`,children:`Specifier`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`specifier`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token operator`,children:`=>`}),` specifier`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),`argument`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`map`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsxs(r.span,{className:`token closure-params`,children:[n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`}),`argument`,n.jsx(r.span,{className:`token closure-punctuation punctuation`,children:`|`})]}),` argument`,n.jsx(r.span,{className:`token punctuation`,children:`.`}),`index`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[`    `,n.jsx(r.span,{className:`token class-name`,children:`Element`}),n.jsx(r.span,{className:`token punctuation`,children:`::`}),n.jsx(r.span,{className:`token class-name`,children:`Literal`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`_`,n.jsx(r.span,{className:`token punctuation`,children:`)`}),` `,n.jsx(r.span,{className:`token operator`,children:`=>`}),` `,n.jsx(r.span,{className:`token class-name`,children:`None`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token punctuation`,children:`}`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`.`}),n.jsx(r.span,{className:`token function`,children:`collect`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]}),n.jsxs(r.span,{className:`code-line`,children:[n.jsx(r.span,{className:`token macro property`,children:`assert_eq!`}),n.jsx(r.span,{className:`token punctuation`,children:`(`}),`indices`,n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`[`}),n.jsx(r.span,{className:`token number`,children:`2`}),n.jsx(r.span,{className:`token punctuation`,children:`,`}),` `,n.jsx(r.span,{className:`token number`,children:`1`}),n.jsx(r.span,{className:`token punctuation`,children:`]`}),n.jsx(r.span,{className:`token punctuation`,children:`)`}),n.jsx(r.span,{className:`token punctuation`,children:`;`}),`
+`]})]})}),`
+`,n.jsxs(r.p,{children:[`빌려 쓰는 리터럴과 형식 지정자는 UTF-8 바이트 범위를 유지합니다. 형식 지정자는 원문,
+플래그, 고정/동적 너비와 정밀도, 길이 수정자, 변환 종류, 원래
+변환 문자, 인덱스 규칙에 따라 결정된 값 인수의 인덱스(1부터 시작)를 제공합니다. 동적 `,n.jsx(r.code,{children:`%*.*f`}),`는
+너비, 정밀도, 값 순으로 인수를 소비합니다. 위치 인수는 순서 변경과
+재사용을 지원하며, 인덱스 지정 방식 혼용, 인덱스 누락, 인덱스 0 사용, 오버플로는 구조화된 오류를 발생시킵니다.
+CoreFoundation은 명시적 인덱스를 127로 제한합니다.
+`,n.jsx(r.code,{children:`parse_specifier(input, first_argument)`}),`는 카탈로그 조각의 첫 토큰 하나를 파싱하며,
+일반 인덱스는 전달된 인수 번호부터 시작합니다. 카탈로그 전체에서 누락된 인덱스를
+채울 수 있으므로 조각 내에서는 위치 인덱스가 연속되지 않아도 됩니다.`]}),`
+`,n.jsxs(r.p,{children:[`Foundation의 의미가 적용됩니다. `,n.jsx(r.code,{children:`%@`}),`는 객체, `,n.jsx(r.code,{children:`%C`}),`는 UTF-16 코드 유닛, `,n.jsx(r.code,{children:`%S`}),`는 UTF-16
+문자열, `,n.jsx(r.code,{children:`%s`}),`는 바이트 문자열, `,n.jsx(r.code,{children:`%D/%U/%O`}),`는 32비트 정수 별칭입니다. 정수용 길이 수정자
+`,n.jsx(r.code,{children:`hh h l ll q j z t`}),`와 부동 소수점용 길이 수정자 `,n.jsx(r.code,{children:`l L`}),`을 지원합니다. 이 의미는 libc와
+다르며, `,n.jsx(r.code,{children:`%lc/%ls`}),`는 UTF-16에 매핑되지 않습니다.`]}),`
+`,n.jsxs(r.p,{children:[`파서는 문서화된 엄격한 하위 집합을 구현합니다. `,n.jsx(r.code,{children:`%n`}),`, 이름 있는
+`,n.jsx(r.code,{children:`.stringsdict`}),` 참조(`,n.jsx(r.code,{children:`%#@name@`}),`), 로깅 개인정보 보호 주석, 아포스트로피
+그룹화, 객체/포인터/문자열/문자 변환에 지정된 길이 수정자를 거부합니다. 잘못된 변환에 대한
+Foundation의 리터럴 폴백은 모방하지 않습니다. 런타임 값,
+ABI 차이, plist 디코딩, 복수형 확장은 호출자가 처리해야 합니다.`]}),`
+`,n.jsxs(r.h2,{id:`번역-카탈로그-검증`,children:[`번역 카탈로그 검증`,n.jsx(r.a,{className:`header-link`,href:`#번역-카탈로그-검증`,children:`#`})]}),`
+`,n.jsx(r.pre,{className:`language-sh`,children:n.jsxs(r.code,{className:`language-sh code-highlight`,children:[n.jsxs(r.span,{className:`code-line`,children:[`formatjs verify `,n.jsx(r.span,{className:`token string`,children:`"Resources/**/*.xcstrings"`}),` `,n.jsx(r.span,{className:`token punctuation`,children:`\\`}),`
+`]}),n.jsx(r.span,{className:`code-line`,children:`  --message-syntax apple-printf --structural-equality
+`})]})}),`
+`,n.jsxs(r.p,{children:[`Apple 모드는 중첩된 기기/복수형
+변형과 이름 있는 치환을 포함한 `,n.jsx(r.code,{children:`.xcstrings`}),` 카탈로그를 허용합니다. 원본 언어는 `,n.jsx(r.code,{children:`sourceLanguage`}),`에서 가져오며,
+원본 현지화가 없으면 원본 값은 문자열 키로 폴백합니다.
+`,n.jsx(r.code,{children:`%#@name@`}),`과 `,n.jsx(r.code,{children:`%arg`}),`는 `,n.jsx(r.code,{children:`argNum`}),` 및 `,n.jsx(r.code,{children:`formatSpecifier`}),` 메타데이터를 통해 확인됩니다.
+복수형 범주는 로케일마다 다를 수 있으며, 분기에서 선택자 값을 생략할 수 있습니다.
+각 분기는 일치하는 원본 케이스 또는 원본
+`,n.jsx(r.code,{children:`other`}),` 폴백의 요구 사항을 유지합니다. 인수 타입/길이와 동적 너비/정밀도 역할은
+일관되게 유지됩니다. 원본 카탈로그는 모든 인수 위치의 타입을 식별해야 합니다.`]}),`
+`,n.jsxs(r.p,{children:[`카탈로그에는 명시적인 포맷팅 플래그가 없습니다. 검증 시 원본 인수 형식 지정자나 치환 메타데이터로
+포맷된 메시지를 추론하며, 일반 퍼센트 텍스트는
+리터럴로 유지됩니다. 퍼센트 뒤에 공백이 오는 경우는 모호하므로 그것만으로는
+원본을 포맷된 메시지로 표시하지 않습니다. 런타임 포맷팅 의도를 항상 추론할 수 있는 것은 아닙니다.
+여러 숫자 인수가 있는 모호한 루트 복수형과 중첩된 이름 있는
+치환은 명시적으로 실패합니다. 네이티브 `,n.jsx(r.code,{children:`.strings`}),`/`,n.jsx(r.code,{children:`.stringsdict`}),` 리소스도
+지원되지만, 플랫 JSON 카탈로그는 지원되지 않습니다. `,n.jsx(r.a,{href:`/docs/tooling/cli#--message-syntax-syntax`,children:`CLI 검증`}),`을 참고하세요.`]}),`
+`,n.jsxs(r.p,{children:[`참고 자료: `,n.jsx(r.a,{href:`https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Strings/Articles/formatSpecifiers.html`,children:`Apple 형식 지정자`}),`,
+`,n.jsx(r.a,{href:`https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/printf.3.html`,children:`Apple printf 문법`}),`.
+테스트는 이 참고 자료와 CoreFoundation의 파서에서 도출되었으며, Linux 테스트가
+Darwin 런타임 적합성을 보장하지는 않습니다.`]})]})}function i(e={}){let{wrapper:i}={...t(),...e.components};return i?n.jsx(i,{...e,children:n.jsx(r,{...e})}):r(e)}export{i as default};
