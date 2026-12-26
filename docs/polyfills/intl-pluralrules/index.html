@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-BdsAH8Df.js"></script>
+    <script type="module" crossorigin src="/assets/index-DAb6PZKk.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -129,8 +129,10 @@ Compact notation uses the shared compact digit defaults. <code class="px-2 py-1 
 returns an ordinary object, reports notation and rounding settings, and lists
 plural categories in the order <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">zero</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">one</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">two</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">few</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">many</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">other</code>.
 <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">selectRange()</code> accepts infinite endpoints; NaN still throws <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">RangeError</code>.</p>
-<p class="mb-4 leading-7 text-gray-300">Compact plural selection uses generated CLDR exponent tables for locales whose
-rules use <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">c</code>/<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">e</code>. It does not require NumberFormat locale data to be installed.</p>
+<p class="mb-4 leading-7 text-gray-300">Compact selection rounds at the scale shown by the locale&#x27;s compact pattern.
+For example, Polish <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">455403</code> rounds to <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">455</code> thousand and selects <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">many</code> for
+<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">455000</code>. PluralRules includes its own CLDR tables, so NumberFormat locale
+data is optional.</p>
 <p class="mb-4 leading-7 text-gray-300">Locale data registers CLDR default-content variants, such as <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">en-US</code> for English.
 Loading regional data preserves explicitly loaded language data.</p>
 <h2 id="rust-on-hermes" class="scroll-mt-8 text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Rust on Hermes<a href="#rust-on-hermes" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
