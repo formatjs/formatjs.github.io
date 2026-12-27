@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-Bf_iUzcD.js"></script>
+    <script type="module" crossorigin src="/assets/index-Dpp-e36_.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -65,8 +65,9 @@ as Rust.</p>
 </span><span class="code-line">    values<span class="token operator">=</span><span class="token punctuation">{</span><span class="token string">&quot;value&quot;</span><span class="token punctuation">:</span> date<span class="token punctuation">(</span><span class="token number">2024</span><span class="token punctuation">,</span> <span class="token number">1</span><span class="token punctuation">,</span> <span class="token number">2</span><span class="token punctuation">)</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line"><span class="token punctuation">)</span>
 </span></code></pre>
-<p class="mb-4 leading-7 text-gray-300">Datetime fields are formatted as supplied. Convert timezone-aware values to the
-desired presentation timezone before formatting.</p>
+<p class="mb-4 leading-7 text-gray-300">Timezone-aware datetimes and epoch milliseconds convert to the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">time_zone</code> passed
+to <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Intl</code>, or the host&#x27;s when it is not set. A <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">date</code> or naive <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">datetime</code> has no
+time zone and formats with the fields it holds.</p>
 <p class="mb-4 leading-7 text-gray-300">Like <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">@formatjs/intl</code>, formatting returns the formatted value directly.
 Recovered missing translations and formatting failures are sent to <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">on_error</code>.</p>
 <p class="mb-4 leading-7 text-gray-300"><code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">Intl</code> also exposes standalone value formatters (<code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">format_number</code>,
