@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-CLARNu4x.js"></script>
+    <script type="module" crossorigin src="/assets/index-DNj-GDEj.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -57,10 +57,28 @@ and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono
 </span><span class="code-line"><span class="token punctuation">}</span>
 </span></code></pre>
 <h3 id="via-node-api" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible">Via Node API<a href="#via-node-api" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
-<p class="mb-4 leading-7 text-gray-300">The extract message descriptors are available via the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">metadata</code> property on the object returned from Babel&#x27;s <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">transform()</code> API:</p>
-<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token function">transform</span><span class="token punctuation">(</span><span class="token string">&#x27;code&#x27;</span><span class="token punctuation">,</span> <span class="token punctuation">{</span>
-</span><span class="code-line">  <span class="token literal-property property">plugins</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">&#x27;formatjs&#x27;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line"><span class="token punctuation">}</span><span class="token punctuation">)</span> <span class="token comment">// =&gt; { code, map, ast, metadata[&#x27;formatjs&#x27;].messages, metadata[&#x27;formatjs&#x27;].meta };</span>
+<p class="mb-4 leading-7 text-gray-300">The plugin passes the extracted message descriptors to the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">onMsgExtracted</code> option, and the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">pragma</code> metadata to the <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">onMetaExtracted</code> option:</p>
+<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token keyword module">import</span> <span class="token imports"><span class="token punctuation">{</span>transformSync<span class="token punctuation">}</span></span> <span class="token keyword module">from</span> <span class="token string">&#x27;@babel/core&#x27;</span>
+</span><span class="code-line">
+</span><span class="code-line"><span class="token keyword">const</span> code <span class="token operator">=</span> <span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">
+</span></span></span><span class="code-line"><span class="token template-string"><span class="token string">  import {defineMessage} from &#x27;react-intl&#x27;
+</span></span></span><span class="code-line"><span class="token template-string"><span class="token string">  defineMessage({defaultMessage: &#x27;Hello&#x27;})
+</span></span></span><span class="code-line"><span class="token template-string"><span class="token string"></span><span class="token template-punctuation string">`</span></span>
+</span><span class="code-line">
+</span><span class="code-line"><span class="token keyword">const</span> messages <span class="token operator">=</span> <span class="token punctuation">[</span><span class="token punctuation">]</span>
+</span><span class="code-line"><span class="token keyword">const</span> meta <span class="token operator">=</span> <span class="token punctuation">{</span><span class="token punctuation">}</span> <span class="token comment">// filled when the `pragma` option is set</span>
+</span><span class="code-line">
+</span><span class="code-line"><span class="token function">transformSync</span><span class="token punctuation">(</span>code<span class="token punctuation">,</span> <span class="token punctuation">{</span>
+</span><span class="code-line">  <span class="token literal-property property">plugins</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+</span><span class="code-line">    <span class="token punctuation">[</span>
+</span><span class="code-line">      <span class="token string">&#x27;formatjs&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">      <span class="token punctuation">{</span>
+</span><span class="code-line">        <span class="token function-variable function">onMsgExtracted</span><span class="token operator">:</span> <span class="token punctuation">(</span><span class="token parameter">filename<span class="token punctuation">,</span> msgs</span><span class="token punctuation">)</span> <span class="token arrow operator">=&gt;</span> messages<span class="token punctuation">.</span><span class="token method function property-access">push</span><span class="token punctuation">(</span><span class="token spread operator">...</span>msgs<span class="token punctuation">)</span><span class="token punctuation">,</span>
+</span><span class="code-line">        <span class="token function-variable function">onMetaExtracted</span><span class="token operator">:</span> <span class="token punctuation">(</span><span class="token parameter">filename<span class="token punctuation">,</span> data</span><span class="token punctuation">)</span> <span class="token arrow operator">=&gt;</span> <span class="token known-class-name class-name">Object</span><span class="token punctuation">.</span><span class="token method function property-access">assign</span><span class="token punctuation">(</span>meta<span class="token punctuation">,</span> data<span class="token punctuation">)</span><span class="token punctuation">,</span>
+</span><span class="code-line">      <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">    <span class="token punctuation">]</span><span class="token punctuation">,</span>
+</span><span class="code-line">  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+</span><span class="code-line"><span class="token punctuation">}</span><span class="token punctuation">)</span>
 </span></code></pre>
 <h2 id="options" class="scroll-mt-8 text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Options<a href="#options" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
 <h3 id="overrideidfn" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible"><strong><code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">overrideIdFn</code></strong><a href="#overrideidfn" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
