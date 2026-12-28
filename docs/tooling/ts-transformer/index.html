@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-D9OBaXGf.js"></script>
+    <script type="module" crossorigin src="/assets/index-NfG1Ww0b.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -27,25 +27,29 @@
 <h2 id="usage" class="scroll-mt-8 text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Usage<a href="#usage" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
 <p class="mb-4 leading-7 text-gray-300">The default message descriptors for the app&#x27;s default language will be processed from: <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">defineMessages()</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">defineMessage()</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">intl.formatMessage</code> and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">&lt;FormattedMessage&gt;</code>; all of which are named exports of the React Intl package.</p>
 <h3 id="via-ts-loader" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible">Via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ts-loader</code><a href="#via-ts-loader" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
+<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token comment">// formatjs-loader.mjs</span>
+</span><span class="code-line"><span class="token keyword module">import</span> <span class="token imports"><span class="token punctuation">{</span>transform<span class="token punctuation">}</span></span> <span class="token keyword module">from</span> <span class="token string">&#x27;@formatjs/ts-transformer&#x27;</span>
+</span><span class="code-line">
+</span><span class="code-line"><span class="token keyword module">export</span> <span class="token keyword module">default</span> <span class="token keyword">function</span> <span class="token function">formatjsLoader</span><span class="token punctuation">(</span><span class="token parameter">source</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+</span><span class="code-line">  <span class="token keyword control-flow">return</span> <span class="token function">transform</span><span class="token punctuation">(</span>source<span class="token punctuation">,</span> <span class="token punctuation">{</span>
+</span><span class="code-line">    <span class="token literal-property property">fileName</span><span class="token operator">:</span> <span class="token keyword">this</span><span class="token punctuation">.</span><span class="token property-access">resourcePath</span><span class="token punctuation">,</span>
+</span><span class="code-line">    <span class="token spread operator">...</span><span class="token keyword">this</span><span class="token punctuation">.</span><span class="token method function property-access">getOptions</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+</span><span class="code-line">  <span class="token punctuation">}</span><span class="token punctuation">)</span>
+</span><span class="code-line"><span class="token punctuation">}</span>
+</span></code></pre>
 <pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line">module<span class="token punctuation">.</span><span class="token property-access">exports</span> <span class="token operator">=</span> <span class="token punctuation">{</span>
 </span><span class="code-line">  <span class="token spread operator">...</span>otherConfigs<span class="token punctuation">,</span>
 </span><span class="code-line">  module<span class="token operator">:</span> <span class="token punctuation">{</span>
 </span><span class="code-line">    rules<span class="token operator">:</span> <span class="token punctuation">[</span>
 </span><span class="code-line">      <span class="token punctuation">{</span>
 </span><span class="code-line">        test<span class="token operator">:</span> <span class="token regex"><span class="token regex-delimiter">/</span><span class="token regex-source language-regex"><span class="token special-escape escape">\.</span>tsx<span class="token quantifier number">?</span><span class="token anchor function">$</span></span><span class="token regex-delimiter">/</span></span><span class="token punctuation">,</span>
+</span><span class="code-line">        <span class="token comment">// Loaders run from last to first</span>
 </span><span class="code-line">        use<span class="token operator">:</span> <span class="token punctuation">[</span>
+</span><span class="code-line">          <span class="token string">&#x27;ts-loader&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">          <span class="token punctuation">{</span>
-</span><span class="code-line">            loader<span class="token operator">:</span> <span class="token string">&#x27;ts-loader&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">            loader<span class="token operator">:</span> <span class="token string">&#x27;./formatjs-loader.mjs&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">            options<span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">              <span class="token function">getCustomTransformers</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                <span class="token keyword">return</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                  before<span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">                    <span class="token function">transform</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
-</span><span class="code-line">                      overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">                    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
-</span><span class="code-line">                  <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">                <span class="token punctuation">}</span>
-</span><span class="code-line">              <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">              overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">            <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line">          <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line">        <span class="token punctuation">]</span><span class="token punctuation">,</span>
@@ -54,67 +58,7 @@
 </span><span class="code-line">  <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line"><span class="token punctuation">}</span>
 </span></code></pre>
-<h3 id="via-ts-jest-in-jestconfigjs" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible">Via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ts-jest</code> in <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">jest.config.js</code><a href="#via-ts-jest-in-jestconfigjs" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
-<div role="alert" class="relative w-full rounded-lg border px-4 py-3 text-sm [&amp;&gt;svg+div]:translate-y-[-3px] [&amp;&gt;svg]:absolute [&amp;&gt;svg]:left-4 [&amp;&gt;svg]:top-4 [&amp;&gt;svg]:text-foreground [&amp;&gt;svg~*]:pl-7 my-4 border-yellow-500 bg-yellow-950 text-yellow-100"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-exclamation-point lucide-alert-triangle lucide-triangle-alert h-4 w-4" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg><h5 class="mb-1 font-medium leading-none tracking-tight">Caution</h5><div class="text-sm [&amp;_p]:leading-relaxed">This requires <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ts-jest@26.4.0</code> or later</div></div>
-<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token comment">// jest.config.js</span>
-</span><span class="code-line">module<span class="token punctuation">.</span><span class="token property-access">exports</span> <span class="token operator">=</span> <span class="token punctuation">{</span>
-</span><span class="code-line">  <span class="token comment">// [...]</span>
-</span><span class="code-line">  <span class="token literal-property property">transform</span><span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">    <span class="token string-property property">&#x27;^.+\\.(ts|tsx)?<div id="root"></div>#x27;</span><span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">      <span class="token string">&#x27;ts-jest&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">      <span class="token punctuation">{</span>
-</span><span class="code-line">        <span class="token literal-property property">astTransformers</span><span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">          <span class="token literal-property property">before</span><span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">            <span class="token punctuation">{</span>
-</span><span class="code-line">              <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">&#x27;@formatjs/ts-transformer/ts-jest-integration.js&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">              <span class="token literal-property property">options</span><span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                <span class="token comment">// options</span>
-</span><span class="code-line">                <span class="token literal-property property">overrideIdFn</span><span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">                <span class="token literal-property property">ast</span><span class="token operator">:</span> <span class="token boolean">true</span><span class="token punctuation">,</span>
-</span><span class="code-line">              <span class="token punctuation">}</span><span class="token punctuation">,</span>
-</span><span class="code-line">            <span class="token punctuation">}</span><span class="token punctuation">,</span>
-</span><span class="code-line">          <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">        <span class="token punctuation">}</span><span class="token punctuation">,</span>
-</span><span class="code-line">      <span class="token punctuation">}</span><span class="token punctuation">,</span>
-</span><span class="code-line">    <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">  <span class="token punctuation">}</span><span class="token punctuation">,</span>
-</span><span class="code-line"><span class="token punctuation">}</span>
-</span></code></pre>
-<h3 id="via-ts-patch" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible">Via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ts-patch</code><a href="#via-ts-patch" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
-<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token punctuation">{</span>
-</span><span class="code-line">  <span class="token property">&quot;compilerOptions&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">    <span class="token property">&quot;plugins&quot;</span><span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">      <span class="token punctuation">{</span>
-</span><span class="code-line">        <span class="token property">&quot;transform&quot;</span><span class="token operator">:</span> <span class="token string">&quot;@formatjs/ts-transformer&quot;</span><span class="token punctuation">,</span>
-</span><span class="code-line">        <span class="token property">&quot;import&quot;</span><span class="token operator">:</span> <span class="token string">&quot;transform&quot;</span><span class="token punctuation">,</span>
-</span><span class="code-line">        <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;config&quot;</span><span class="token punctuation">,</span>
-</span><span class="code-line">        <span class="token property">&quot;overrideIdFn&quot;</span><span class="token operator">:</span> <span class="token string">&quot;[sha512:contenthash:base64:6]&quot;</span><span class="token punctuation">,</span>
-</span><span class="code-line">        <span class="token property">&quot;ast&quot;</span><span class="token operator">:</span> <span class="token boolean">true</span>
-</span><span class="code-line">      <span class="token punctuation">}</span>
-</span><span class="code-line">    <span class="token punctuation">]</span>
-</span><span class="code-line">  <span class="token punctuation">}</span>
-</span><span class="code-line"><span class="token punctuation">}</span>
-</span></code></pre>
-<h3 id="via-rollup-plugin-typescript2" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible">Via <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">rollup-plugin-typescript2</code><a href="#via-rollup-plugin-typescript2" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
-<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token comment">// rollup.config.js</span>
-</span><span class="code-line">
-</span><span class="code-line"><span class="token keyword">export</span> <span class="token keyword">default</span> <span class="token punctuation">{</span>
-</span><span class="code-line">  input<span class="token operator">:</span> <span class="token string">&#x27;./main.ts&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">
-</span><span class="code-line">  plugins<span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">    <span class="token function">typescript</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
-</span><span class="code-line">      <span class="token function-variable function">transformers</span><span class="token operator">:</span> <span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">(</span><span class="token punctuation">{</span>
-</span><span class="code-line">        before<span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">          <span class="token function">transform</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
-</span><span class="code-line">            overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">            ast<span class="token operator">:</span> <span class="token boolean">true</span><span class="token punctuation">,</span>
-</span><span class="code-line">          <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
-</span><span class="code-line">        <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">      <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
-</span><span class="code-line">    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
-</span><span class="code-line">  <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line"><span class="token punctuation">}</span>
-</span></code></pre>
+<p class="mb-4 leading-7 text-gray-300">Since version 5, this package transforms source text and is no longer a TypeScript custom transformer, so <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ts-jest</code>, <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ts-patch</code> and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">rollup-plugin-typescript2</code> cannot load it. For Rollup and other bundlers, use <a href="/docs/tooling/unplugin" class="text-purple-400 hover:text-purple-300 underline decoration-purple-500/50 hover:decoration-purple-400 transition-colors">@formatjs/unplugin</a>.</p>
 <h2 id="options" class="scroll-mt-8 text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Options<a href="#options" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
 <h3 id="overrideidfn" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible"><strong><code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">overrideIdFn</code></strong><a href="#overrideidfn" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
 <p class="mb-4 leading-7 text-gray-300">A function with the signature <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">(id: string, defaultMessage: string, description: string|object) =&gt; string</code> which allows you to override the ID both in the extracted javascript and messages.</p>
@@ -149,20 +93,14 @@
 </span><span class="code-line">    rules<span class="token operator">:</span> <span class="token punctuation">[</span>
 </span><span class="code-line">      <span class="token punctuation">{</span>
 </span><span class="code-line">        test<span class="token operator">:</span> <span class="token regex"><span class="token regex-delimiter">/</span><span class="token regex-source language-regex"><span class="token special-escape escape">\.</span>tsx<span class="token quantifier number">?</span><span class="token anchor function">$</span></span><span class="token regex-delimiter">/</span></span><span class="token punctuation">,</span>
+</span><span class="code-line">        <span class="token comment">// Loaders run from last to first</span>
 </span><span class="code-line">        use<span class="token operator">:</span> <span class="token punctuation">[</span>
+</span><span class="code-line">          <span class="token string">&#x27;ts-loader&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">          <span class="token punctuation">{</span>
-</span><span class="code-line">            loader<span class="token operator">:</span> <span class="token string">&#x27;ts-loader&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">            loader<span class="token operator">:</span> <span class="token string">&#x27;./formatjs-loader.mjs&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">            options<span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">              <span class="token function">getCustomTransformers</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                <span class="token keyword">return</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                  before<span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">                    <span class="token function">transform</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
-</span><span class="code-line">                      overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">                      additionalComponentNames<span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">&#x27;CustomButton&#x27;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">                    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
-</span><span class="code-line">                  <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">                <span class="token punctuation">}</span>
-</span><span class="code-line">              <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">              overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">              additionalComponentNames<span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">&#x27;CustomButton&#x27;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
 </span><span class="code-line">            <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line">          <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line">        <span class="token punctuation">]</span><span class="token punctuation">,</span>
@@ -197,20 +135,14 @@
 </span><span class="code-line">    rules<span class="token operator">:</span> <span class="token punctuation">[</span>
 </span><span class="code-line">      <span class="token punctuation">{</span>
 </span><span class="code-line">        test<span class="token operator">:</span> <span class="token regex"><span class="token regex-delimiter">/</span><span class="token regex-source language-regex"><span class="token special-escape escape">\.</span>tsx<span class="token quantifier number">?</span><span class="token anchor function">$</span></span><span class="token regex-delimiter">/</span></span><span class="token punctuation">,</span>
+</span><span class="code-line">        <span class="token comment">// Loaders run from last to first</span>
 </span><span class="code-line">        use<span class="token operator">:</span> <span class="token punctuation">[</span>
+</span><span class="code-line">          <span class="token string">&#x27;ts-loader&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">          <span class="token punctuation">{</span>
-</span><span class="code-line">            loader<span class="token operator">:</span> <span class="token string">&#x27;ts-loader&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">            loader<span class="token operator">:</span> <span class="token string">&#x27;./formatjs-loader.mjs&#x27;</span><span class="token punctuation">,</span>
 </span><span class="code-line">            options<span class="token operator">:</span> <span class="token punctuation">{</span>
-</span><span class="code-line">              <span class="token function">getCustomTransformers</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                <span class="token keyword">return</span> <span class="token punctuation">{</span>
-</span><span class="code-line">                  before<span class="token operator">:</span> <span class="token punctuation">[</span>
-</span><span class="code-line">                    <span class="token function">transform</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
-</span><span class="code-line">                      overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
-</span><span class="code-line">                      additionalFunctionNames<span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">&#x27;t&#x27;</span><span class="token punctuation">,</span> <span class="token string">&#x27;$formatMessage&#x27;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">                    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
-</span><span class="code-line">                  <span class="token punctuation">]</span><span class="token punctuation">,</span>
-</span><span class="code-line">                <span class="token punctuation">}</span>
-</span><span class="code-line">              <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">              overrideIdFn<span class="token operator">:</span> <span class="token string">&#x27;[sha512:contenthash:base64:6]&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">              additionalFunctionNames<span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">&#x27;t&#x27;</span><span class="token punctuation">,</span> <span class="token string">&#x27;$formatMessage&#x27;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
 </span><span class="code-line">            <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line">          <span class="token punctuation">}</span><span class="token punctuation">,</span>
 </span><span class="code-line">        <span class="token punctuation">]</span><span class="token punctuation">,</span>
