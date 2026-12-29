@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-DtfLQ7Uv.js"></script>
+    <script type="module" crossorigin src="/assets/index-DOq0frT5.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -279,6 +279,26 @@ in a <a href="/docs/polyfills/intl-numberformat#supported-units" class="text-pur
 <h2 id="formatplural" class="scroll-mt-8 text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">formatPlural<a href="#formatplural" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
 <pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token keyword">type</span> <span class="token class-name">PluralFormatOptions</span> <span class="token operator">=</span> <span class="token punctuation">{</span>
 </span><span class="code-line">  type<span class="token operator">?</span><span class="token operator">:</span> <span class="token string">&#x27;cardinal&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;ordinal&#x27;</span> <span class="token operator">=</span> <span class="token string">&#x27;cardinal&#x27;</span>
+</span><span class="code-line">  minimumIntegerDigits<span class="token operator">?</span><span class="token operator">:</span> <span class="token builtin">number</span>
+</span><span class="code-line">  minimumFractionDigits<span class="token operator">?</span><span class="token operator">:</span> <span class="token builtin">number</span>
+</span><span class="code-line">  maximumFractionDigits<span class="token operator">?</span><span class="token operator">:</span> <span class="token builtin">number</span>
+</span><span class="code-line">  minimumSignificantDigits<span class="token operator">?</span><span class="token operator">:</span> <span class="token builtin">number</span>
+</span><span class="code-line">  maximumSignificantDigits<span class="token operator">?</span><span class="token operator">:</span> <span class="token builtin">number</span>
+</span><span class="code-line">  roundingPriority<span class="token operator">?</span><span class="token operator">:</span> <span class="token string">&#x27;auto&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;morePrecision&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;lessPrecision&#x27;</span>
+</span><span class="code-line">  roundingIncrement<span class="token operator">?</span><span class="token operator">:</span> <span class="token builtin">number</span>
+</span><span class="code-line">  roundingMode<span class="token operator">?</span><span class="token operator">:</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;ceil&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;floor&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;expand&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;trunc&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;halfCeil&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;halfFloor&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;halfExpand&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;halfTrunc&#x27;</span>
+</span><span class="code-line">    <span class="token operator">|</span> <span class="token string">&#x27;halfEven&#x27;</span>
+</span><span class="code-line">  trailingZeroDisplay<span class="token operator">?</span><span class="token operator">:</span> <span class="token string">&#x27;auto&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;stripIfInteger&#x27;</span>
+</span><span class="code-line">  notation<span class="token operator">?</span><span class="token operator">:</span> <span class="token string">&#x27;standard&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;scientific&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;engineering&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;compact&#x27;</span>
+</span><span class="code-line">  compactDisplay<span class="token operator">?</span><span class="token operator">:</span> <span class="token string">&#x27;short&#x27;</span> <span class="token operator">|</span> <span class="token string">&#x27;long&#x27;</span>
 </span><span class="code-line"><span class="token punctuation">}</span>
 </span><span class="code-line">
 </span><span class="code-line"><span class="token keyword">function</span> <span class="token function">formatPlural</span><span class="token punctuation">(</span>
