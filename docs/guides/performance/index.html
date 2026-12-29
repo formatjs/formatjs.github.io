@@ -9,7 +9,7 @@
             gtag('js', new Date());
             gtag('config', 'G-4H6ZM973P2');
           </script>
-    <script type="module" crossorigin src="/assets/index-CB40ke2M.js"></script>
+    <script type="module" crossorigin src="/assets/index-BaCxLfNs.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BhBwtB4W.css">
   </head>
   <body>
@@ -41,8 +41,26 @@
 <h2 id="remove-the-parser-40-smaller" class="scroll-mt-8 text-3xl font-bold mt-10 mb-4 text-white hover:[&amp;_.header-link]:visible border-b border-purple-500/20 pb-3">Remove the parser (~40% smaller)<a href="#remove-the-parser-40-smaller" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h2>
 <p class="mb-4 leading-7 text-gray-300">If <strong>all</strong> your messages and <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">defaultMessage</code>s are pre-compiled as AST (via the CLI or a bundler plugin with <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">ast: true</code>), you can alias <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">@formatjs/icu-messageformat-parser</code> to its no-parser variant. This removes the parser code entirely and shrinks <code class="px-2 py-1 rounded-md bg-purple-900/30 text-purple-300 font-mono text-sm border border-purple-500/20">react-intl</code> by ~40%.</p>
 <h3 id="webpack--nextjs" class="scroll-mt-8 text-2xl font-semibold mt-8 mb-3 text-purple-300 hover:[&amp;_.header-link]:visible">webpack / Next.js<a href="#webpack--nextjs" class="header-link invisible ml-2 text-purple-400 no-underline text-sm hover:text-purple-300 transition-colors">#</a></h3>
-<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token comment">// next.config.js or webpack.config.js</span>
+<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token comment">// webpack.config.js</span>
 </span><span class="code-line">module<span class="token punctuation">.</span><span class="token property-access">exports</span> <span class="token operator">=</span> <span class="token punctuation">{</span>
+</span><span class="code-line">  <span class="token literal-property property">resolve</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+</span><span class="code-line">    <span class="token literal-property property">alias</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+</span><span class="code-line">      <span class="token string-property property">&#x27;@formatjs/icu-messageformat-parser&#x27;</span><span class="token operator">:</span>
+</span><span class="code-line">        <span class="token string">&#x27;@formatjs/icu-messageformat-parser/no-parser.js&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line"><span class="token punctuation">}</span>
+</span></code></pre>
+<pre dir="ltr" class="relative group p-5 mb-6 overflow-auto text-left bg-gradient-to-br from-gray-900 to-gray-950 text-gray-200 rounded-lg border border-purple-500/20 shadow-xl hover:border-purple-500/40 transition-colors"><code class="font-mono text-sm"><span class="code-line"><span class="token comment">// next.config.js</span>
+</span><span class="code-line">module<span class="token punctuation">.</span><span class="token property-access">exports</span> <span class="token operator">=</span> <span class="token punctuation">{</span>
+</span><span class="code-line">  <span class="token comment">// Turbopack, the default since Next.js 16</span>
+</span><span class="code-line">  <span class="token literal-property property">turbopack</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+</span><span class="code-line">    <span class="token literal-property property">resolveAlias</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+</span><span class="code-line">      <span class="token string-property property">&#x27;@formatjs/icu-messageformat-parser&#x27;</span><span class="token operator">:</span>
+</span><span class="code-line">        <span class="token string">&#x27;@formatjs/icu-messageformat-parser/no-parser.js&#x27;</span><span class="token punctuation">,</span>
+</span><span class="code-line">    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+</span><span class="code-line">  <span class="token comment">// `next build --webpack`</span>
 </span><span class="code-line">  <span class="token function">webpack</span><span class="token punctuation">(</span><span class="token parameter">config</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
 </span><span class="code-line">    config<span class="token punctuation">.</span><span class="token property-access">resolve</span><span class="token punctuation">.</span><span class="token property-access">alias</span><span class="token punctuation">[</span><span class="token string">&#x27;@formatjs/icu-messageformat-parser&#x27;</span><span class="token punctuation">]</span> <span class="token operator">=</span>
 </span><span class="code-line">      <span class="token string">&#x27;@formatjs/icu-messageformat-parser/no-parser.js&#x27;</span>
