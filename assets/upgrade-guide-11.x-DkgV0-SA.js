@@ -1,3 +1,0 @@
-import{n,t}from"./index-D1e9SPbK.js";var e=n();function r(n){let r={a:`a`,p:`p`,...t(),...n.components};return e.jsxs(r.p,{children:[`O React Intl 11 foi uma versão de transição instável. Atualize para a versão patch 12.x mais recente
-usando o `,e.jsx(r.a,{href:`/docs/react-intl/upgrade-guide-12.x`,children:`guia de atualização combinado 11/12`}),`.
-Todas as instruções de migração são mantidas lá.`]})}function i(n={}){let{wrapper:i}={...t(),...n.components};return i?e.jsx(i,{...n,children:e.jsx(r,{...n})}):r(n)}export{i as default};
