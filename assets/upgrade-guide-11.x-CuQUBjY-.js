@@ -1,3 +1,0 @@
-import{n,t}from"./index-C0meO3Bl.js";var e=n();function r(n){let r={a:`a`,p:`p`,...t(),...n.components};return e.jsxs(r.p,{children:[`كان الإصدار 11 من React Intl إصدارًا انتقاليًا غير مستقر. قم بالترقية إلى أحدث إصدار تصحيحي من 12.x
-باستخدام `,e.jsx(r.a,{href:`/docs/react-intl/upgrade-guide-12.x`,children:`دليل الترقية المشترك للإصدارين 11/12`}),`.
-جميع تعليمات الانتقال محفوظة ومحدَّثة هناك.`]})}function i(n={}){let{wrapper:i}={...t(),...n.components};return i?e.jsx(i,{...n,children:e.jsx(r,{...n})}):r(n)}export{i as default};
